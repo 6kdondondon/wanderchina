@@ -19,6 +19,8 @@
 
   <properties>
     <java.version>21</java.version>
+    <!-- JaCoCo 数据文件路径;Windows 中文用户名下经 -Djacoco.destFile 覆盖为无中文路径 -->
+    <jacoco.destFile>${project.build.directory}/jacoco.exec</jacoco.destFile>
   </properties>
 
   <dependencies>
@@ -66,6 +68,58 @@
       <plugin>
         <groupId>org.springframework.boot</groupId>
         <artifactId>spring-boot-maven-plugin</artifactId>
+      </plugin>
+      <!-- JaCoCo:测试覆盖率报告(mvn test 自动生成 target/site/jacoco)。
+           Windows 中文路径下 -javaagent 的 destfile 绝对路径经 cmd.exe 传递会编码损坏导致 JVM 启动失败,
+           本机可加 -Djacoco.destFile=E:/maven-repo/jacoco.exec 指向无中文路径(Linux/CI 用默认值即可) -->
+      <plugin>
+        <groupId>org.jacoco</groupId>
+        <artifactId>jacoco-maven-plugin</artifactId>
+        <version>0.8.13</version>
+        <executions>
+          <execution>
+            <id>prepare-agent</id>
+            <goals>
+              <goal>prepare-agent</goal>
+            </goals>
+            <configuration>
+              <destFile>${jacoco.destFile}</destFile>
+            </configuration>
+          </execution>
+          <execution>
+            <id>report</id>
+            <phase>test</phase>
+            <goals>
+              <goal>report</goal>
+            </goals>
+            <configuration>
+              <dataFile>${jacoco.destFile}</dataFile>
+            </configuration>
+          </execution>
+          <execution>
+            <id>check</id>
+            <phase>verify</phase>
+            <goals>
+              <goal>check</goal>
+            </goals>
+            <configuration>
+              <dataFile>${jacoco.destFile}</dataFile>
+              <rules>
+                <rule>
+                  <element>BUNDLE</element>
+                  <limits>
+                    <!-- 企业 MVP 行覆盖门禁:≥80% -->
+                    <limit>
+                      <counter>LINE</counter>
+                      <value>COVEREDRATIO</value>
+                      <minimum>0.80</minimum>
+                    </limit>
+                  </limits>
+                </rule>
+              </rules>
+            </configuration>
+          </execution>
+        </executions>
       </plugin>
     </plugins>
   </build>

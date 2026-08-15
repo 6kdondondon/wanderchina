@@ -1,5 +1,14 @@
 server:
   port: 8080
+  servlet:
+    session:
+      # 会话安全加固:30 分钟超时 + Cookie httpOnly/sameSite=strict
+      # secure 由部署环境注入(生产 HTTPS 设 SESSION_COOKIE_SECURE=true;dev http 保持 false)
+      timeout: 30m
+      cookie:
+        http-only: true
+        same-site: strict
+        secure: ${SESSION_COOKIE_SECURE:false}
 
 spring:
   application:
@@ -26,6 +35,12 @@ management:
     web:
       exposure:
         include: health
+
+app:
+  # 社区图片上传目录(单机部署;阶段 5 换 OSS)
+  upload-dir: ./uploads
+  # CSRF Origin 白名单(逗号分隔;部署时替换为公网域名)
+  allowed-origins: ${ALLOWED_ORIGINS:http://localhost:3000,http://localhost:8080}
 
 ai:
   deepseek:

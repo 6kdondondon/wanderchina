@@ -13,3 +13,6 @@ ai:
   rate-limit:
     guest-daily: 2
     user-daily: 5
+
+app:
+  upload-dir: ${java.io.tmpdir}/wanderchina-uploads-test
