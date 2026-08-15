@@ -1,9 +1,13 @@
 package com.example.myfirstproject.ai;
 
-/** 当日问答次数超限，映射 429 RATE_LIMITED */
+/** 操作次数超限,映射 429 RATE_LIMITED */
 public class RateLimitedException extends RuntimeException {
 
     public RateLimitedException() {
-        super("当日问答次数已达上限，请明天再来或登录获取更高配额");
+        super("操作过于频繁,请稍后再试");
+    }
+
+    public RateLimitedException(String message) {
+        super(message);
     }
 }

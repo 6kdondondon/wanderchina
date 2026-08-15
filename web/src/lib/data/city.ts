@@ -8,6 +8,8 @@ import type { AttractionPostDetail, CityDetail, CitySummary } from "@/types/city
  */
 const API_BASE_URL = process.env.API_BASE_URL ?? "http://localhost:8080";
 
+export { API_BASE_URL };
+
 /**
  * 城市详情数据源：服务端 fetch（直连后端）。
  * 用 React cache 去重，generateMetadata 与页面渲染共享同一次请求。

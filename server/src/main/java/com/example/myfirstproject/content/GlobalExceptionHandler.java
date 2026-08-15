@@ -6,6 +6,8 @@ import com.example.myfirstproject.ai.RateLimitedException;
 import com.example.myfirstproject.auth.EmailTakenException;
 import com.example.myfirstproject.auth.InvalidCredentialsException;
 import com.example.myfirstproject.auth.UnauthorizedException;
+import com.example.myfirstproject.community.ModerationRejectedException;
+import com.example.myfirstproject.community.PostNotFoundException;
 import com.example.myfirstproject.favorite.AttractionNotFoundException;
 import org.slf4j.Logger;
 import org.slf4j.LoggerFactory;
@@ -81,6 +83,18 @@ public class GlobalExceptionHandler {
     @ResponseStatus(HttpStatus.GATEWAY_TIMEOUT)
     public ApiError handleAiTimeout(AiTimeoutException e) {
         return ApiError.of(ErrorCode.AI_TIMEOUT, "AI 响应超时");
+    }
+
+    @ExceptionHandler(ModerationRejectedException.class)
+    public ResponseEntity<ApiError> handleModerationRejected(ModerationRejectedException e) {
+        return ResponseEntity.status(HttpStatus.UNPROCESSABLE_ENTITY)
+                .body(ApiError.of(ErrorCode.MODERATION_REJECTED, e.getMessage()));
+    }
+
+    @ExceptionHandler(PostNotFoundException.class)
+    public ResponseEntity<ApiError> handlePostNotFound(PostNotFoundException e) {
+        return ResponseEntity.status(HttpStatus.NOT_FOUND)
+                .body(ApiError.of(ErrorCode.POST_NOT_FOUND, e.getMessage()));
     }
 
     @ExceptionHandler(Exception.class)
