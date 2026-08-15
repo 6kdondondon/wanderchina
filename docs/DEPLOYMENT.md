@@ -13,12 +13,14 @@
 | `DB_PASSWORD` | MySQL 密码(可选,默认空) | `your-password` |
 | `API_BASE_URL` | 前端服务端直连后端地址(可选,默认 http://localhost:8080;部署时设为后端公网地址) | `https://api.example.com` |
 | `SITE_URL` | 站点公网地址,用于 sitemap 与 JSON-LD(可选,默认 http://localhost:3000) | `https://www.example.com` |
+| `ALLOWED_ORIGINS` | CSRF 白名单(逗号分隔,生产必填:设为公网域名,如 `https://www.example.com`;默认 localhost) | `https://www.example.com` |
+| `SESSION_COOKIE_SECURE` | 生产 HTTPS 环境必设为 `true`(Cookie secure 属性;dev http 保持 false) | `true` |
 
 ## 启动顺序
 
 1. 启动本地 MySQL(确保存在 `wanderchina` 库)
 2. 后端:`cd server && mvn spring-boot:run`(8080 端口)
-3. 前端:`cd web && npm run dev`(3000 端口,dev 环境经 rewrites 代理 `/api/*`)
+3. 前端:`cd web && npm run dev`(3000 端口,dev 环境经 rewrites 代理 `/api/*` 与 `/uploads/*`)
 
 ## 内容修改指引(无需改代码)
 

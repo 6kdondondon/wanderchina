@@ -1,6 +1,6 @@
 "use client";
 
-import { useCallback, useEffect, useState } from "react";
+import { useCallback, useEffect, useRef, useState } from "react";
 import { useLanguage } from "@/lib/i18n/language";
 import { dictionaries } from "@/lib/i18n/dictionaries";
 import { fetchHotDestinations } from "@/lib/data/destinations";
@@ -24,6 +24,8 @@ export function HotDestinations() {
   const { lang } = useLanguage();
   const dict = dictionaries[lang];
   const [state, setState] = useState<LoadState>({ status: "loading" });
+  /** 首次加载失败后才展示重试;重试再次失败直接隐藏(避免 loading 状态丢失失败标记) */
+  const failedOnceRef = useRef(false);
 
   const load = useCallback(async () => {
     setState({ status: "loading" });
@@ -31,7 +33,12 @@ export function HotDestinations() {
       const data = await fetchHotDestinations(8);
       setState(data.length > 0 ? { status: "success", data } : { status: "hidden" });
     } catch {
-      setState((prev) => (prev.status === "error" ? { status: "hidden" } : { status: "error" }));
+      if (failedOnceRef.current) {
+        setState({ status: "hidden" });
+      } else {
+        failedOnceRef.current = true;
+        setState({ status: "error" });
+      }
     }
   }, []);
 
