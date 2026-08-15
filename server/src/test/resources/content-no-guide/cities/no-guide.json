@@ -1,0 +1,146 @@
+{
+  "id": "dest-001",
+  "slug": "no-guide",
+  "cityName": {
+    "zh": "无攻略城",
+    "en": "No Guide City"
+  },
+  "coverImage": "https://images.unsplash.com/photo-1748180689500-3066301a942f?w=2400&q=85",
+  "description": {
+    "zh": "用于测试缺失 guide 的夹具。",
+    "en": "Fixture for missing guide validation."
+  },
+  "viewCount": 100,
+  "attractions": [
+    {
+      "id": "ng-01",
+      "name": {
+        "zh": "景点一",
+        "en": "Site One"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "ng-02",
+      "name": {
+        "zh": "景点二",
+        "en": "Site Two"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "二。",
+        "en": "Two."
+      },
+      "image": "https://images.unsplash.com/photo-2?w=1600&q=85"
+    },
+    {
+      "id": "ng-03",
+      "name": {
+        "zh": "景点三",
+        "en": "Site Three"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "三。",
+        "en": "Three."
+      },
+      "image": "https://images.unsplash.com/photo-3?w=1600&q=85"
+    },
+    {
+      "id": "ng-04",
+      "name": {
+        "zh": "景点四",
+        "en": "Site Four"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "四。",
+        "en": "Four."
+      },
+      "image": "https://images.unsplash.com/photo-4?w=1600&q=85"
+    },
+    {
+      "id": "ng-01-4",
+      "name": {
+        "zh": "景点一4",
+        "en": "Site One4"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "ng-01-5",
+      "name": {
+        "zh": "景点一5",
+        "en": "Site One5"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "ng-01-6",
+      "name": {
+        "zh": "景点一6",
+        "en": "Site One6"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "ng-01-7",
+      "name": {
+        "zh": "景点一7",
+        "en": "Site One7"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "ng-01-8",
+      "name": {
+        "zh": "景点一8",
+        "en": "Site One8"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "ng-01-9",
+      "name": {
+        "zh": "景点一9",
+        "en": "Site One9"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    }
+  ]
+}

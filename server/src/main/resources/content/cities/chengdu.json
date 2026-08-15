@@ -1,0 +1,357 @@
+{
+  "id": "dest-004",
+  "slug": "chengdu",
+  "cityName": {
+    "zh": "成都",
+    "en": "Chengdu"
+  },
+  "coverImage": "https://images.unsplash.com/photo-1527118732049-c88155f2107c?w=2400&q=85&auto=format&fit=crop",
+  "description": {
+    "zh": "熊猫之都，茶馆与火锅的慢生活天堂，麻辣鲜香皆在街头巷尾。",
+    "en": "The panda capital where teahouse afternoons and hotpot nights set the city's famously slow pace."
+  },
+  "viewCount": 74800,
+  "attractions": [
+    {
+      "id": "chengdu-01",
+      "name": {
+        "zh": "大熊猫基地",
+        "en": "Giant Panda Base"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "大熊猫繁育研究基地，近距离看熊猫啃竹，最好赶在上午十点喂食前。",
+        "en": "See pandas munching bamboo at close range at the research base — best before the 10am feeding time."
+      },
+      "image": "https://images.unsplash.com/photo-1722079898452-35ddeb76d302?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "chengdu-02",
+      "name": {
+        "zh": "宽窄巷子",
+        "en": "Kuanzhai Alleys"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "三条清代平行街巷，茶馆、小吃与四合院餐厅林立。",
+        "en": "Three parallel Qing-dynasty alleys lined with teahouses, snack stalls and courtyard restaurants."
+      },
+      "image": "https://images.unsplash.com/photo-1765188987976-78ebb1d79a43?w=1600&q=85"
+    },
+    {
+      "id": "chengdu-03",
+      "name": {
+        "zh": "武侯祠",
+        "en": "Wuhou Shrine"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "纪念蜀汉丞相诸葛亮的祠庙，青苔庭院、红墙与千年古柏。",
+        "en": "A temple to Zhuge Liang, chancellor of Shu Han — mossy courtyards, red walls and an 1,800-year-old cypress."
+      },
+      "image": "https://images.unsplash.com/photo-1777096760891-b5c31442f8a3?w=1600&q=85"
+    },
+    {
+      "id": "chengdu-04",
+      "name": {
+        "zh": "锦里",
+        "en": "Jinli Street"
+      },
+      "category": "food",
+      "description": {
+        "zh": "武侯祠旁灯笼高挂的古街，川剧变脸与街头小吃闻名。",
+        "en": "A lantern-lit ancient street beside Wuhou Shrine, famous for Sichuan opera face-changing and street snacks."
+      },
+      "image": "https://images.unsplash.com/photo-1603459771691-d4022336e755?w=1600&q=85"
+    },
+    {
+      "id": "chengdu-05",
+      "name": {
+        "zh": "人民公园",
+        "en": "People's Park"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "鹤鸣茶社的竹椅与盖碗茶，成都慢生活的总部。",
+        "en": "Bamboo chairs and lidded tea bowls at Heming Teahouse — headquarters of Chengdu's slow life."
+      },
+      "image": "https://images.unsplash.com/photo-1527118732049-c88155f2107c?w=1600&q=85"
+    },
+    {
+      "id": "chengdu-06",
+      "name": {
+        "zh": "春熙路·太古里",
+        "en": "Chunxi Road & Taikoo Li"
+      },
+      "category": "shopping",
+      "description": {
+        "zh": "百年商街与时尚慢街区并存，爬墙熊猫与古寺是意外的风景。",
+        "en": "A century-old shopping street beside a fashion slow-block, with a wall-climbing panda and an ancient temple as surprises."
+      },
+      "image": "https://images.unsplash.com/photo-1653224699395-6f0f35e3a2c9?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "chengdu-07",
+      "name": {
+        "zh": "杜甫草堂",
+        "en": "Du Fu Thatched Cottage"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "诗圣杜甫在成都的故居，楠木翠竹间的川西园林。",
+        "en": "The poet-sage Du Fu's Chengdu home, a Sichuan garden of nanmu and bamboo."
+      },
+      "image": "https://images.unsplash.com/photo-1663054332304-76e10e190c76?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "chengdu-08",
+      "name": {
+        "zh": "金沙遗址博物馆",
+        "en": "Jinsha Site Museum"
+      },
+      "category": "museum",
+      "description": {
+        "zh": "三千年前古蜀都邑遗址，太阳神鸟金饰是成都的标志。",
+        "en": "A three-thousand-year-old Shu capital, home to the Sun and Immortal Birds ornament that symbols Chengdu."
+      },
+      "image": "https://images.unsplash.com/photo-1621575898452-52e0b64970f2?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "chengdu-09",
+      "name": {
+        "zh": "青城山",
+        "en": "Mount Qingcheng"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "道教发源地，青城天下幽，前山道观后山瀑布。",
+        "en": "A birthplace of Taoism — 'the most secluded mountain under heaven', temples in front, waterfalls behind."
+      },
+      "image": "https://images.unsplash.com/photo-1516420995102-77bf04a31ef9?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "chengdu-10",
+      "name": {
+        "zh": "都江堰",
+        "en": "Dujiangyan Irrigation System"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "两千余年仍在使用的无坝引水工程，天府之国的源头。",
+        "en": "The world's oldest working dam-less water project and the source of the Land of Abundance."
+      },
+      "image": "https://images.unsplash.com/photo-1725076021478-173130f22f06?w=1600&q=80&auto=format&fit=crop"
+    }
+  ],
+  "guide": {
+    "itinerary": [
+      {
+        "durationDays": 1,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "熊猫与老街",
+              "en": "Pandas and Old Lanes"
+            },
+            "highlights": [
+              "Giant Panda Base",
+              "Kuanzhai Alleys"
+            ],
+            "note": {
+              "zh": "早八点到熊猫基地赶喂食时间，午后回城在宽窄巷子喝茶掏耳朵。",
+              "en": "Reach the panda base by 8am for feeding time, then return to town for tea and an ear cleaning in the Kuanzhai alleys."
+            }
+          }
+        ]
+      },
+      {
+        "durationDays": 3,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "熊猫与古街",
+              "en": "Pandas and Ancient Streets"
+            },
+            "highlights": [
+              "Giant Panda Base",
+              "Jinli Street"
+            ],
+            "note": {
+              "zh": "上午熊猫基地，晚上锦里灯笼下的川剧变脸与小吃。",
+              "en": "Pandas in the morning; lantern-lit Jinli Street by night for face-changing opera and snacks."
+            }
+          },
+          {
+            "day": 2,
+            "title": {
+              "zh": "三国与巷弄",
+              "en": "Three Kingdoms and Alleyways"
+            },
+            "highlights": [
+              "Wuhou Shrine",
+              "Kuanzhai Alleys"
+            ],
+            "note": {
+              "zh": "上午武侯祠看三国遗迹，下午宽窄巷子泡茶馆，感受成都式慢生活。",
+              "en": "Morning at the Wuhou Shrine for Three Kingdoms history, afternoon sipping tea in Kuanzhai's courtyard teahouses."
+            }
+          },
+          {
+            "day": 3,
+            "title": {
+              "zh": "古堰与岷江",
+              "en": "The Ancient Weir"
+            },
+            "highlights": [
+              "Dujiangyan Irrigation System"
+            ],
+            "note": {
+              "zh": "乘城际列车 30 分钟到都江堰，走安澜索桥看鱼嘴分水工程。",
+              "en": "Take the 30-minute intercity train to Dujiangyan, cross the Anlan bridge and see how the weir still tames the Min River."
+            }
+          }
+        ]
+      }
+    ],
+    "transport": {
+      "title": {
+        "zh": "交通指南",
+        "en": "Getting There & Around"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "机场",
+            "en": "Airports"
+          },
+          "detail": {
+            "zh": "双流(CTU)距市区 16 公里，地铁 10 号线直达；天府(TFU)较远，机场快线约 1 小时。",
+            "en": "Shuangliu (CTU) is 16km from town on metro line 10; Tianfu (TFU) is farther — the express bus takes about an hour."
+          }
+        },
+        {
+          "label": {
+            "zh": "高铁",
+            "en": "High-speed rail"
+          },
+          "detail": {
+            "zh": "成都东站直达重庆(1h)、西安(3h)；都江堰乘犀浦站城际列车 30 分钟。",
+            "en": "Chengdu East links to Chongqing (1h) and Xi'an (3h); Dujiangyan is a 30-minute intercity ride from Xipu station."
+          }
+        },
+        {
+          "label": {
+            "zh": "市内",
+            "en": "In the city"
+          },
+          "detail": {
+            "zh": "地铁覆盖主要景点，熊猫基地有直达公交专线；骑行老城巷弄也很合适。",
+            "en": "The metro covers the main sights with a direct bus to the panda base; the old lanes are made for cycling."
+          }
+        }
+      ]
+    },
+    "food": {
+      "title": {
+        "zh": "美食清单",
+        "en": "What to Eat"
+      },
+      "intro": {
+        "zh": "成都把麻辣写成了一本菜谱——火锅滚烫、串串飘香、小吃从早吃到晚。",
+        "en": "Chengdu turned mala into a cookbook — bubbling hotpot, skewers by the hundred and snacks from dawn to midnight."
+      },
+      "mustTry": [
+        {
+          "name": {
+            "zh": "麻辣火锅",
+            "en": "Sichuan Hotpot"
+          },
+          "why": {
+            "zh": "牛油红锅配毛肚鸭肠，蘸蒜蓉香油碟才是本地吃法。",
+            "en": "Beef-tallow broth with tripe and duck intestine — dip in garlic-sesame oil like a local."
+          }
+        },
+        {
+          "name": {
+            "zh": "担担面",
+            "en": "Dandan Noodles"
+          },
+          "why": {
+            "zh": "芽菜肉末与红油拌面，麻辣鲜香一碗过瘾。",
+            "en": "Wheat noodles under chilli oil, preserved greens and minced pork — a spicy bowl worth the trip alone."
+          }
+        },
+        {
+          "name": {
+            "zh": "冒菜/串串",
+            "en": "Maocai & Skewers"
+          },
+          "why": {
+            "zh": "自选食材烫一锅，或数签子结账的串串香，是成都夜宵的灵魂。",
+            "en": "Pick your ingredients and let the broth do the rest — skewer joints that count sticks at the till are Chengdu's nightlife."
+          }
+        }
+      ]
+    },
+    "practical": {
+      "title": {
+        "zh": "实用信息",
+        "en": "Good to Know"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "最佳季节",
+            "en": "Best time"
+          },
+          "detail": {
+            "zh": "3–5 月与 9–11 月宜人；熊猫夏天躲空调房，建议清晨参观。",
+            "en": "March–May and September–November are pleasant; pandas retreat indoors in summer, so visit early."
+          }
+        },
+        {
+          "label": {
+            "zh": "门票预约",
+            "en": "Entry & tickets"
+          },
+          "detail": {
+            "zh": "熊猫基地需实名预约，热门时段一票难求；武侯祠与都江堰可现场购票。",
+            "en": "Book the panda base in advance — peak slots sell out; Wuhou Shrine and Dujiangyan sell tickets on site."
+          }
+        },
+        {
+          "label": {
+            "zh": "支付",
+            "en": "Payments"
+          },
+          "detail": {
+            "zh": "支付宝/微信全城通用，路边小吃摊也不例外。",
+            "en": "Alipay/WeChat Pay work everywhere, down to the street snack stalls."
+          }
+        },
+        {
+          "label": {
+            "zh": "网络",
+            "en": "Internet"
+          },
+          "detail": {
+            "zh": "机场凭护照办本地 SIM 或直接漫游；市区信号稳定。",
+            "en": "Get a local SIM at the airport with your passport or use roaming; coverage in town is solid."
+          }
+        },
+        {
+          "label": {
+            "zh": "过境免签",
+            "en": "Visa-free transit"
+          },
+          "detail": {
+            "zh": "中国 240 小时过境免签覆盖多国旅客，出行前请确认适用条件与联程机票要求。",
+            "en": "China's 240-hour visa-free transit policy covers many nationalities — confirm your eligibility and onward-ticket rules before booking."
+          }
+        }
+      ]
+    }
+  }
+}

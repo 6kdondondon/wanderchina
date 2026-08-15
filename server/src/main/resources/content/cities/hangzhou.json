@@ -1,0 +1,357 @@
+{
+  "id": "dest-006",
+  "slug": "hangzhou",
+  "cityName": {
+    "zh": "杭州",
+    "en": "Hangzhou"
+  },
+  "coverImage": "https://images.unsplash.com/photo-1588252910189-9c9f5535646b?w=2400&q=85&auto=format&fit=crop",
+  "description": {
+    "zh": "西湖山水间的江南名城，龙井茶山与千年古刹点缀其间。",
+    "en": "A lakeside capital of southern elegance, ringed by West Lake, Longjing tea hills and thousand-year-old temples."
+  },
+  "viewCount": 52100,
+  "attractions": [
+    {
+      "id": "hangzhou-01",
+      "name": {
+        "zh": "西湖",
+        "en": "West Lake"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "世界文化遗产，白堤苏堤柳浪闻莺环湖一周，三潭印月即一元纸币背面。",
+        "en": "A UNESCO-listed lake ringed by causeways, willows and pagodas — the Three Ponds Mirroring the Moon graces the ¥1 note."
+      },
+      "image": "https://images.unsplash.com/photo-1588252910189-9c9f5535646b?w=1600&q=85"
+    },
+    {
+      "id": "hangzhou-02",
+      "name": {
+        "zh": "灵隐寺",
+        "en": "Lingyin Temple"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "江南名刹，千年殿堂与飞来峰石窟造像相映。",
+        "en": "One of China's great Zen temples, with 1,600-year-old halls and Buddhist carvings in the Feilai Peak grottoes."
+      },
+      "image": "https://images.unsplash.com/photo-1701070658926-5a7844890fb6?w=1600&q=85"
+    },
+    {
+      "id": "hangzhou-03",
+      "name": {
+        "zh": "龙井茶园",
+        "en": "Longjing Tea Village"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "龙井茶山层层叠翠，可在农家小院品一盏现炒新茶。",
+        "en": "Terraced hillsides of Dragon Well tea bushes where you can sip freshly roasted leaves at a farmhouse."
+      },
+      "image": "https://images.unsplash.com/photo-1656931619701-cf21d302dacb?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "hangzhou-04",
+      "name": {
+        "zh": "西溪湿地",
+        "en": "Xixi Wetland"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "1150 公顷城市湿地，芦荡水道纵横，摇橹船缓缓穿行。",
+        "en": "A 1,150-hectare urban wetland of reed beds and boat channels, best explored by slow punt."
+      },
+      "image": "https://images.unsplash.com/photo-1588333903329-81fa9cd48599?w=1600&q=85"
+    },
+    {
+      "id": "hangzhou-05",
+      "name": {
+        "zh": "雷峰塔",
+        "en": "Leifeng Pagoda"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "湖畔八角塔，登顶可揽西湖全景，白娘子传说萦绕。",
+        "en": "A lakeside octagonal pagoda with panoramic West Lake views, tied to the Legend of the White Snake."
+      },
+      "image": "https://images.unsplash.com/photo-1701070658926-5a7844890fb6?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "hangzhou-06",
+      "name": {
+        "zh": "宋城",
+        "en": "Songcheng"
+      },
+      "category": "theme-park",
+      "description": {
+        "zh": "仿宋主题公园，《宋城千古情》演出是必看节目。",
+        "en": "A Song-dynasty theme park whose 'Romance of the Song Dynasty' show is the must-see act."
+      },
+      "image": "https://images.unsplash.com/photo-1530003869863-a1df77a829ae?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "hangzhou-07",
+      "name": {
+        "zh": "河坊街",
+        "en": "Hefang Street"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "南宋御街余脉，胡庆余堂与定胜糕的百年老铺一条街。",
+        "en": "A branch of the Southern Song imperial avenue, lined with Huqingyutang and century-old snack shops."
+      },
+      "image": "https://images.unsplash.com/photo-1556811459-4dd84308172e?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "hangzhou-08",
+      "name": {
+        "zh": "九溪烟树",
+        "en": "Nine Creeks"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "龙井山下的溪谷步道，夏日溯溪与雾中树影闻名。",
+        "en": "A streamside valley trail below Longjing, famed for summer wading and misty tree shadows."
+      },
+      "image": "https://images.unsplash.com/photo-1734701427870-9363d81c2758?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "hangzhou-09",
+      "name": {
+        "zh": "京杭大运河(拱宸桥)",
+        "en": "Grand Canal (Gongchen Bridge)"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "世界最长人工运河的南端，拱宸桥下货船至今往来。",
+        "en": "The southern end of the world's longest canal, cargo boats still passing Gongchen Bridge today."
+      },
+      "image": "https://images.unsplash.com/photo-1642177584449-fa0b017dccc7?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "hangzhou-10",
+      "name": {
+        "zh": "千岛湖",
+        "en": "Qiandao Lake"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "新安江水电站蓄水而成的千岛之湖，水质全国一流。",
+        "en": "A thousand-island lake born of the Xin'an River dam, with the nation's finest water quality."
+      },
+      "image": "https://images.unsplash.com/photo-1731152603302-60bf370dd1f9?w=1600&q=80&auto=format&fit=crop"
+    }
+  ],
+  "guide": {
+    "itinerary": [
+      {
+        "durationDays": 1,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "西湖经典一日",
+              "en": "West Lake Classic"
+            },
+            "highlights": [
+              "West Lake",
+              "Leifeng Pagoda"
+            ],
+            "note": {
+              "zh": "步行、骑行或乘船环湖，日落前登雷峰塔俯瞰苏堤白堤。",
+              "en": "Circle the lake by foot, bike or boat; climb Leifeng Pagoda at sunset for the classic view over the causeways."
+            }
+          }
+        ]
+      },
+      {
+        "durationDays": 3,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "湖光塔影",
+              "en": "Lakes and Pagodas"
+            },
+            "highlights": [
+              "West Lake",
+              "Leifeng Pagoda"
+            ],
+            "note": {
+              "zh": "上午游船赏湖，下午登雷峰塔，傍晚沿苏堤散步看灯影。",
+              "en": "Morning boat ride on West Lake, afternoon at Leifeng Pagoda, evening stroll along the Su Causeway."
+            }
+          },
+          {
+            "day": 2,
+            "title": {
+              "zh": "古刹与茶山",
+              "en": "Temples and Tea"
+            },
+            "highlights": [
+              "Lingyin Temple",
+              "Longjing Tea Village"
+            ],
+            "note": {
+              "zh": "上午灵隐寺看飞来峰石窟，下午龙井村茶农家品现炒新茶。",
+              "en": "Pilgrim through Lingyin Temple's grottoes in the morning, then sip fresh Dragon Well in the Longjing hills."
+            }
+          },
+          {
+            "day": 3,
+            "title": {
+              "zh": "湿地慢舟",
+              "en": "Wetlands and Farewell"
+            },
+            "highlights": [
+              "Xixi Wetland"
+            ],
+            "note": {
+              "zh": "摇橹船缓缓穿行西溪芦荡，离城前在湖边吃一顿早晚饭。",
+              "en": "Punt slowly through the reed beds of Xixi Wetland before an early dinner by the lake."
+            }
+          }
+        ]
+      }
+    ],
+    "transport": {
+      "title": {
+        "zh": "交通指南",
+        "en": "Getting There & Around"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "机场",
+            "en": "Airports"
+          },
+          "detail": {
+            "zh": "萧山机场(HGH)在城东 30 公里，地铁 1 号线与机场大巴约 1 小时到西湖。",
+            "en": "Hangzhou Xiaoshan (HGH) is 30km east; metro line 1 and the airport bus reach West Lake in about an hour."
+          }
+        },
+        {
+          "label": {
+            "zh": "高铁",
+            "en": "High-speed rail"
+          },
+          "detail": {
+            "zh": "杭州东站距上海虹桥 45 分钟、距苏州 1 小时，非常适合一日往返。",
+            "en": "Hangzhou East is 45 minutes from Shanghai Hongqiao and 1h from Suzhou — perfect for day trips."
+          }
+        },
+        {
+          "label": {
+            "zh": "市内",
+            "en": "In the city"
+          },
+          "detail": {
+            "zh": "共享单车与电单车是主流；湖边步行最惬意，其余公交 ¥2 可达。",
+            "en": "Bikes and e-scooters dominate; the lakeside is walkable, and buses ¥2 cover the rest."
+          }
+        }
+      ]
+    },
+    "food": {
+      "title": {
+        "zh": "美食清单",
+        "en": "What to Eat"
+      },
+      "intro": {
+        "zh": "杭帮菜淡雅细腻——龙井虾仁的茶香、东坡肉的酥烂与山间时令笋鲜。",
+        "en": "Hangzhou's kitchen is delicate — tea-scented shrimp, slow-braised pork and bamboo shoots from the hills."
+      },
+      "mustTry": [
+        {
+          "name": {
+            "zh": "东坡肉",
+            "en": "Dongpo Pork"
+          },
+          "why": {
+            "zh": "以诗人苏东坡命名的红烧五花肉，瓦罐慢煨入口即化。",
+            "en": "Braised pork belly named after the poet Su Dongpo — meltingly soft, served in a clay pot."
+          }
+        },
+        {
+          "name": {
+            "zh": "龙井虾仁",
+            "en": "Longjing Shrimp"
+          },
+          "why": {
+            "zh": "河虾仁与龙井新茶同炒，湖滨餐厅的招牌菜。",
+            "en": "River shrimp stir-fried with Dragon Well tea leaves — the city's signature, best at lakeside restaurants."
+          }
+        },
+        {
+          "name": {
+            "zh": "叫化鸡",
+            "en": "Beggar's Chicken"
+          },
+          "why": {
+            "zh": "荷叶包裹泥焗而成，敲开泥壳香气扑鼻。",
+            "en": "Chicken wrapped in lotus leaf and baked in clay — crack the shell open for the aromatics."
+          }
+        }
+      ]
+    },
+    "practical": {
+      "title": {
+        "zh": "实用信息",
+        "en": "Good to Know"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "最佳季节",
+            "en": "Best time"
+          },
+          "detail": {
+            "zh": "3–4 月赏花，10 月看湖畔金枫；夏季湿热。",
+            "en": "March–April for blossom, October for golden lakeside maples; summer is hot and humid."
+          }
+        },
+        {
+          "label": {
+            "zh": "门票预约",
+            "en": "Entry & tickets"
+          },
+          "detail": {
+            "zh": "灵隐寺需在线购票；西湖本身免费且全天开放。",
+            "en": "Lingyin Temple tickets online; West Lake itself is free and open 24/7."
+          }
+        },
+        {
+          "label": {
+            "zh": "支付",
+            "en": "Payments"
+          },
+          "detail": {
+            "zh": "支付宝/微信通用；茶农家可备少量现金。",
+            "en": "Alipay/WeChat Pay standard; keep small cash for tea farms."
+          }
+        },
+        {
+          "label": {
+            "zh": "网络",
+            "en": "Internet"
+          },
+          "detail": {
+            "zh": "漫游或本地 SIM；湖边咖啡馆一般有 Wi-Fi。",
+            "en": "Roaming or a local SIM; lakeside cafés generally have Wi-Fi."
+          }
+        },
+        {
+          "label": {
+            "zh": "过境免签",
+            "en": "Visa-free transit"
+          },
+          "detail": {
+            "zh": "中国 240 小时过境免签覆盖多国旅客，出行前请确认适用条件与联程机票要求。",
+            "en": "China's 240-hour visa-free transit policy covers many nationalities — confirm your eligibility and onward-ticket rules before booking."
+          }
+        }
+      ]
+    }
+  }
+}

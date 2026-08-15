@@ -1,0 +1,358 @@
+{
+  "id": "dest-002",
+  "slug": "xian",
+  "cityName": {
+    "zh": "西安",
+    "en": "Xi'an"
+  },
+  "coverImage": "https://images.unsplash.com/photo-1751453658451-dfcc78316d17?w=2400&q=85&auto=format&fit=crop",
+  "description": {
+    "zh": "十三朝古都，兵马俑与古城墙之下，是丝绸之路的起点。",
+    "en": "A 13-dynasty capital and the Silk Road's starting point, guarded by the Terracotta Army and its ancient walls."
+  },
+  "viewCount": 96200,
+  "attractions": [
+    {
+      "id": "xian-01",
+      "name": {
+        "zh": "兵马俑",
+        "en": "Terracotta Army"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "八千余件真人大小的陶俑，守卫着中国第一位皇帝的陵墓。",
+        "en": "Over 8,000 life-size clay warriors guarding the tomb of China's first emperor since the 3rd century BC."
+      },
+      "image": "https://images.unsplash.com/photo-1751453658451-dfcc78316d17?w=1600&q=85"
+    },
+    {
+      "id": "xian-02",
+      "name": {
+        "zh": "西安城墙",
+        "en": "Xi'an City Wall"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "世界保存最完好的古城墙，骑行环游 13.7 公里俯瞰老城。",
+        "en": "The world's best-preserved ancient city wall — cycle the full 13.7 km loop for views over the old city."
+      },
+      "image": "https://images.unsplash.com/photo-1716637116193-7b12401aa343?w=1600&q=85"
+    },
+    {
+      "id": "xian-03",
+      "name": {
+        "zh": "大雁塔",
+        "en": "Giant Wild Goose Pagoda"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "唐代七层佛塔，为存放玄奘自印度带回的经卷而建。",
+        "en": "A 7-storey Tang-dynasty pagoda built to house Buddhist scriptures brought from India by the monk Xuanzang."
+      },
+      "image": "https://images.unsplash.com/photo-1779008794954-5e2e14e6dbee?w=1600&q=85"
+    },
+    {
+      "id": "xian-04",
+      "name": {
+        "zh": "回民街",
+        "en": "Muslim Quarter"
+      },
+      "category": "food",
+      "description": {
+        "zh": "鼓楼后热闹的美食街，biangbiang 面、肉夹馍与柿饼香气四溢。",
+        "en": "A lively food street behind the Drum Tower where stalls serve hand-pulled biangbiang noodles, roujiamo and persimmon cakes."
+      },
+      "image": "https://images.unsplash.com/photo-1742689502186-fe7d6aa1402a?w=1600&q=85"
+    },
+    {
+      "id": "xian-05",
+      "name": {
+        "zh": "华清宫",
+        "en": "Huaqing Palace"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "骊山脚下的唐代温泉行宫，唐玄宗与杨贵妃的避寒之地。",
+        "en": "Tang-dynasty hot-spring palace at the foot of Mount Li, once the imperial retreat of Emperor Xuanzong."
+      },
+      "image": "https://images.unsplash.com/photo-1753611262261-cdc9dce81b42?w=1600&q=85"
+    },
+    {
+      "id": "xian-06",
+      "name": {
+        "zh": "大唐不夜城",
+        "en": "Great Tang All Day Mall"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "仿唐主题步行街，夜晚的灯光、演出与汉服人群构成盛唐景象。",
+        "en": "A Tang-themed pedestrian street where lights, performances and hanfu crowds conjure the golden age at night."
+      },
+      "image": "https://images.unsplash.com/photo-1663863546538-f9fa787cc673?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "xian-07",
+      "name": {
+        "zh": "陕西历史博物馆",
+        "en": "Shaanxi History Museum"
+      },
+      "category": "museum",
+      "description": {
+        "zh": "免费开放的一百七十万件馆藏，大唐遗宝与何家村窖藏是镇馆之宝。",
+        "en": "A free museum of 1.7 million artefacts, famed for the Tang treasures and the Hejiacun hoard."
+      },
+      "image": "https://images.unsplash.com/photo-1723360480906-44dc0d612f0f?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "xian-08",
+      "name": {
+        "zh": "钟鼓楼",
+        "en": "Bell & Drum Towers"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "西安城的圆心，晨钟暮鼓六百余年，四条大街在此交汇。",
+        "en": "The centre of Xi'an — morning bell and evening drum for six centuries, four great avenues meeting below."
+      },
+      "image": "https://images.unsplash.com/photo-1698307227259-a31eb39b9944?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "xian-09",
+      "name": {
+        "zh": "西安博物院(小雁塔)",
+        "en": "Small Wild Goose Pagoda"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "荐福寺内的唐代砖塔，历经六次地震不倒，雁塔晨钟闻名。",
+        "en": "A Tang brick pagoda in the Jianfu Temple that survived six earthquakes, famed for its morning bell."
+      },
+      "image": "https://images.unsplash.com/photo-1569685794205-a8fc87049f5d?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "xian-10",
+      "name": {
+        "zh": "大明宫国家遗址公园",
+        "en": "Daming Palace Site"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "唐代规模最大的宫殿群遗址，丝绸之路的东方起点。",
+        "en": "The largest Tang palace complex ever built, an eastern anchor of the Silk Road."
+      },
+      "image": "https://images.unsplash.com/photo-1606753928262-5530735aa7e2?w=1600&q=80&auto=format&fit=crop"
+    }
+  ],
+  "guide": {
+    "itinerary": [
+      {
+        "durationDays": 1,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "兵马俑与城墙",
+              "en": "Terracotta Army & City Wall"
+            },
+            "highlights": [
+              "Terracotta Army",
+              "Xi'an City Wall"
+            ],
+            "note": {
+              "zh": "早班公交去兵马俑（市区约 1 小时），午后返回，夕阳时上城墙骑行。",
+              "en": "Catch the early bus to the Terracotta Army (1h from downtown), return by mid-afternoon and cycle the City Wall at golden hour."
+            }
+          }
+        ]
+      },
+      {
+        "durationDays": 3,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "军阵与老街",
+              "en": "Warriors and the Old City"
+            },
+            "highlights": [
+              "Terracotta Army",
+              "Muslim Quarter"
+            ],
+            "note": {
+              "zh": "上午兵马俑，晚上回民街灯笼下吃 biangbiang 面。",
+              "en": "Morning with the Terracotta Army, evening at the Muslim Quarter for biangbiang noodles under the lanterns."
+            }
+          },
+          {
+            "day": 2,
+            "title": {
+              "zh": "雁塔与温泉",
+              "en": "Pagodas and Palaces"
+            },
+            "highlights": [
+              "Giant Wild Goose Pagoda",
+              "Huaqing Palace"
+            ],
+            "note": {
+              "zh": "上午大雁塔，下午去骊山脚下的华清池温泉行宫。",
+              "en": "Visit the Giant Wild Goose Pagoda in the morning, then ride out to Huaqing Palace at Mount Li's foot."
+            }
+          },
+          {
+            "day": 3,
+            "title": {
+              "zh": "环城与市集",
+              "en": "Walls and Markets"
+            },
+            "highlights": [
+              "Xi'an City Wall",
+              "Muslim Quarter"
+            ],
+            "note": {
+              "zh": "租自行车环城墙一周，余下时间在回民街小摊慢慢吃。",
+              "en": "Rent a bike and circle the City Wall, then spend the rest of the day grazing the Muslim Quarter stalls."
+            }
+          }
+        ]
+      }
+    ],
+    "transport": {
+      "title": {
+        "zh": "交通指南",
+        "en": "Getting There & Around"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "机场",
+            "en": "Airports"
+          },
+          "detail": {
+            "zh": "咸阳机场(XIY)距市区约 40 公里，地铁 14 号线约 1 小时进城。",
+            "en": "Xi'an Xianyang (XIY) is 40km from downtown; metro line 14 links it to the city in about an hour."
+          }
+        },
+        {
+          "label": {
+            "zh": "高铁",
+            "en": "High-speed rail"
+          },
+          "detail": {
+            "zh": "西安北站是京昆轴枢纽，乘地铁南行 30 分钟即达城墙与雁塔。",
+            "en": "Xi'an North is a major hub on the Beijing–Chengdu axis; the wall and pagoda sit 30 minutes south by metro."
+          }
+        },
+        {
+          "label": {
+            "zh": "市内",
+            "en": "In the city"
+          },
+          "detail": {
+            "zh": "地铁 2/4 号线覆盖主要景点，城墙内步行或共享电动车最灵活。",
+            "en": "Metro lines 2 and 4 cover the main sights; within the walled city, walking or an e-bike is often fastest."
+          }
+        }
+      ]
+    },
+    "food": {
+      "title": {
+        "zh": "美食清单",
+        "en": "What to Eat"
+      },
+      "intro": {
+        "zh": "西安的味道是面、羊肉与香料——丝绸之路的粮仓，用手拿着吃才痛快。",
+        "en": "Xi'an's food is wheat, lamb and spice — a Silk Road larder that rewards eating with your hands."
+      },
+      "mustTry": [
+        {
+          "name": {
+            "zh": "肉夹馍",
+            "en": "Roujiamo"
+          },
+          "why": {
+            "zh": "酥脆馍里夹慢炖腊汁肉，钟楼旁小摊的“中式汉堡”。",
+            "en": "A flaky flatbread stuffed with slow-braised pork — 'the Chinese hamburger' from street carts near the Bell Tower."
+          }
+        },
+        {
+          "name": {
+            "zh": "Biangbiang 面",
+            "en": "Biangbiang Noodles"
+          },
+          "why": {
+            "zh": "裤带般宽的扯面淋热油辣子，回民街看师傅甩面本身就是表演。",
+            "en": "Belt-wide hand-pulled noodles under hot oil and chilli; watch them slap the dough at Muslim Quarter stalls."
+          }
+        },
+        {
+          "name": {
+            "zh": "羊肉泡馍",
+            "en": "Yangrou Paomo"
+          },
+          "why": {
+            "zh": "掰碎的馍浸入羊肉汤，先撕小块再回锅是本地人的仪式。",
+            "en": "Crumbled flatbread soaked in mutton broth — a local ritual; tear the bread into small pieces first."
+          }
+        }
+      ]
+    },
+    "practical": {
+      "title": {
+        "zh": "实用信息",
+        "en": "Good to Know"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "最佳季节",
+            "en": "Best time"
+          },
+          "detail": {
+            "zh": "3–5 月与 9–11 月温和；夏季热，冬季干冷但兵马俑展厅在室内。",
+            "en": "March–May and September–November are mild; summer is hot and winter is dry but the Terracotta Army is indoors."
+          }
+        },
+        {
+          "label": {
+            "zh": "门票预约",
+            "en": "Entry & tickets"
+          },
+          "detail": {
+            "zh": "兵马俑需在线实名预约，建议选工作日；俑坑距市区约 1 小时。",
+            "en": "Book the Terracotta Army online and go on weekdays; the pits are 1h from the centre."
+          }
+        },
+        {
+          "label": {
+            "zh": "支付",
+            "en": "Payments"
+          },
+          "detail": {
+            "zh": "支付宝/微信全城通用，小摊也收现金。",
+            "en": "Alipay/WeChat Pay everywhere; cash is still accepted at small stalls."
+          }
+        },
+        {
+          "label": {
+            "zh": "网络",
+            "en": "Internet"
+          },
+          "detail": {
+            "zh": "机场凭护照办理本地 SIM 或直接用国际漫游。",
+            "en": "Set up roaming or a local SIM at the airport with your passport."
+          }
+        },
+        {
+          "label": {
+            "zh": "过境免签",
+            "en": "Visa-free transit"
+          },
+          "detail": {
+            "zh": "中国 240 小时过境免签覆盖多国旅客，出行前请确认适用条件与联程机票要求。",
+            "en": "China's 240-hour visa-free transit policy covers many nationalities — confirm your eligibility and onward-ticket rules before booking."
+          }
+        }
+      ]
+    }
+  }
+}

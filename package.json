@@ -1,0 +1,13 @@
+{
+  "name": "wanderchina-e2e-tests",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WanderChina 首页 E2E 测试工程（Playwright）",
+  "scripts": {
+    "test:e2e": "playwright test --config tests/e2e/playwright.config.ts",
+    "test:e2e:install-browsers": "playwright install chromium"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.62.1"
+  }
+}

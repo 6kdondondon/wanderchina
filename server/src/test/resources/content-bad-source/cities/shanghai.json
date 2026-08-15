@@ -1,0 +1,276 @@
+{
+  "id": "dest-shanghai",
+  "slug": "shanghai",
+  "cityName": {
+    "zh": "上海",
+    "en": "Shanghai"
+  },
+  "coverImage": "https://images.unsplash.com/photo-99?w=2400&q=85",
+  "description": {
+    "zh": "上海简介",
+    "en": "Intro of Shanghai."
+  },
+  "viewCount": 50000,
+  "attractions": [
+    {
+      "id": "shanghai-01",
+      "name": {
+        "zh": "外滩",
+        "en": "The Bund"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "外滩简介",
+        "en": "Intro of The Bund."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-02",
+      "name": {
+        "zh": "豫园",
+        "en": "Yu Garden"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "豫园简介",
+        "en": "Intro of Yu Garden."
+      },
+      "image": "https://images.unsplash.com/photo-2?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-03",
+      "name": {
+        "zh": "东方明珠",
+        "en": "Oriental Pearl Tower"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "东方明珠简介",
+        "en": "Intro of Oriental Pearl Tower."
+      },
+      "image": "https://images.unsplash.com/photo-3?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-04",
+      "name": {
+        "zh": "武康路",
+        "en": "Wukang Road"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "武康路简介",
+        "en": "Intro of Wukang Road."
+      },
+      "image": "https://images.unsplash.com/photo-4?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-05",
+      "name": {
+        "zh": "上海迪士尼",
+        "en": "Shanghai Disneyland"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "上海迪士尼简介",
+        "en": "Intro of Shanghai Disneyland."
+      },
+      "image": "https://images.unsplash.com/photo-5?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-06",
+      "name": {
+        "zh": "田子坊",
+        "en": "Tianzifang"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "田子坊简介",
+        "en": "Intro of Tianzifang."
+      },
+      "image": "https://images.unsplash.com/photo-6?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-07",
+      "name": {
+        "zh": "法租界",
+        "en": "Former French Concession"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "法租界简介",
+        "en": "Intro of Former French Concession."
+      },
+      "image": "https://images.unsplash.com/photo-7?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-08",
+      "name": {
+        "zh": "上海博物馆",
+        "en": "Shanghai Museum"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "上海博物馆简介",
+        "en": "Intro of Shanghai Museum."
+      },
+      "image": "https://images.unsplash.com/photo-8?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-09",
+      "name": {
+        "zh": "南京路",
+        "en": "Nanjing Road"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "南京路简介",
+        "en": "Intro of Nanjing Road."
+      },
+      "image": "https://images.unsplash.com/photo-9?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-10",
+      "name": {
+        "zh": "朱家角",
+        "en": "Zhujiajiao"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "朱家角简介",
+        "en": "Intro of Zhujiajiao."
+      },
+      "image": "https://images.unsplash.com/photo-10?w=1600&q=85"
+    }
+  ],
+  "guide": {
+    "itinerary": [
+      {
+        "durationDays": 1,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "一日",
+              "en": "Day One"
+            },
+            "highlights": [
+              "The Bund",
+              "Yu Garden"
+            ],
+            "note": {
+              "zh": "一。",
+              "en": "One."
+            }
+          }
+        ]
+      },
+      {
+        "durationDays": 3,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "三日一",
+              "en": "Day One of Three"
+            },
+            "highlights": [
+              "The Bund",
+              "Yu Garden"
+            ],
+            "note": {
+              "zh": "三一。",
+              "en": "Three one."
+            }
+          },
+          {
+            "day": 2,
+            "title": {
+              "zh": "三日二",
+              "en": "Day Two of Three"
+            },
+            "highlights": [
+              "Yu Garden"
+            ],
+            "note": {
+              "zh": "三二。",
+              "en": "Three two."
+            }
+          },
+          {
+            "day": 3,
+            "title": {
+              "zh": "三日三",
+              "en": "Day Three of Three"
+            },
+            "highlights": [
+              "The Bund"
+            ],
+            "note": {
+              "zh": "三三。",
+              "en": "Three three."
+            }
+          }
+        ]
+      }
+    ],
+    "transport": {
+      "title": {
+        "zh": "交通",
+        "en": "Transport"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "地铁",
+            "en": "Metro"
+          },
+          "detail": {
+            "zh": "地铁。",
+            "en": "Metro."
+          }
+        }
+      ]
+    },
+    "food": {
+      "title": {
+        "zh": "美食",
+        "en": "Food"
+      },
+      "intro": {
+        "zh": "美食。",
+        "en": "Food."
+      },
+      "mustTry": [
+        {
+          "name": {
+            "zh": "小吃",
+            "en": "Snack"
+          },
+          "why": {
+            "zh": "好吃。",
+            "en": "Tasty."
+          }
+        }
+      ]
+    },
+    "practical": {
+      "title": {
+        "zh": "实用",
+        "en": "Practical"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "季节",
+            "en": "Season"
+          },
+          "detail": {
+            "zh": "春秋。",
+            "en": "Spring."
+          }
+        }
+      ]
+    }
+  }
+}

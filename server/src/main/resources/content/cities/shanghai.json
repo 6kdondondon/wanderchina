@@ -1,0 +1,357 @@
+{
+  "id": "dest-005",
+  "slug": "shanghai",
+  "cityName": {
+    "zh": "上海",
+    "en": "Shanghai"
+  },
+  "coverImage": "https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2?w=2400&q=85&auto=format&fit=crop",
+  "description": {
+    "zh": "外滩与陆家嘴隔江相望，梧桐街区的摩登与老城厢的烟火并存。",
+    "en": "Where the Bund faces the Pudong skyline, and leafy former concession streets meet the buzz of the Old City."
+  },
+  "viewCount": 69300,
+  "attractions": [
+    {
+      "id": "shanghai-01",
+      "name": {
+        "zh": "外滩",
+        "en": "The Bund"
+      },
+      "category": "urban",
+      "description": {
+        "zh": "沿江一英里殖民时代银行建筑，对岸便是浦东摩天楼群。",
+        "en": "A riverside mile of colonial-era banks facing the futuristic Pudong skyline across the Huangpu."
+      },
+      "image": "https://images.unsplash.com/photo-1474181487882-5abf3f0ba6c2?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-02",
+      "name": {
+        "zh": "豫园",
+        "en": "Yu Garden"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "十六世纪古典园林，假山、锦鲤池与九曲桥藏于老城厢。",
+        "en": "A 16th-century classical garden of rockeries, koi ponds and zigzag bridges tucked into the Old City."
+      },
+      "image": "https://images.unsplash.com/photo-1764777447121-b80eee46f829?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-03",
+      "name": {
+        "zh": "东方明珠",
+        "en": "Oriental Pearl Tower"
+      },
+      "category": "urban",
+      "description": {
+        "zh": "浦东地标，259 米高空玻璃观光廊俯瞰黄浦江。",
+        "en": "Pudong's iconic space-age tower with glass-floor observation decks 259 m above the river."
+      },
+      "image": "https://images.unsplash.com/photo-1573682049304-8b252dbc683d?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-04",
+      "name": {
+        "zh": "武康路",
+        "en": "Wukang Road"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "原法租界梧桐街道，老洋房与武康大楼沿街而立。",
+        "en": "A leafy former French Concession street lined with plane trees, historic villas and the Wukang Mansion."
+      },
+      "image": "https://images.unsplash.com/photo-1688369439113-bd145ea4bb1e?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-05",
+      "name": {
+        "zh": "上海迪士尼",
+        "en": "Shanghai Disneyland"
+      },
+      "category": "urban",
+      "description": {
+        "zh": "中国内地首座迪士尼乐园，拥有全球最大的迪士尼城堡。",
+        "en": "Mainland China's first Disney park, home to the largest Disney castle in the world."
+      },
+      "image": "https://images.unsplash.com/photo-1742269801558-8ec3bb2ca44e?w=1600&q=85"
+    },
+    {
+      "id": "shanghai-06",
+      "name": {
+        "zh": "田子坊",
+        "en": "Tianzifang"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "石库门弄堂里的画廊与手作店,居民与艺术家共享窄巷。",
+        "en": "Galleries and craft shops in shikumen lanes, where residents and artists share the narrow alleys."
+      },
+      "image": "https://images.unsplash.com/photo-1618933198854-ee406476827c?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "shanghai-07",
+      "name": {
+        "zh": "法租界",
+        "en": "Former French Concession"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "百年梧桐下的老洋房街区,咖啡馆与梧桐光影铺满思南路。",
+        "en": "Century-old villas under plane trees, where café light and leaf shadow fill Sinan Road."
+      },
+      "image": "https://images.unsplash.com/photo-1516545595035-b494dd0161e4?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "shanghai-08",
+      "name": {
+        "zh": "上海博物馆",
+        "en": "Shanghai Museum"
+      },
+      "category": "museum",
+      "description": {
+        "zh": "免费开放的顶级青铜与陶瓷馆藏,天圆地方的文明仓库。",
+        "en": "A free, world-class treasury of bronzes and ceramics in a 'round heaven, square earth' landmark."
+      },
+      "image": "https://images.unsplash.com/photo-1590144662036-33bf0ebd2c7f?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "shanghai-09",
+      "name": {
+        "zh": "南京路步行街",
+        "en": "Nanjing Road"
+      },
+      "category": "shopping",
+      "description": {
+        "zh": "从人民广场到外滩的百年商业街,老字号与霓虹灯共存。",
+        "en": "A century-old shopping avenue from People's Square to the Bund, where heritage brands meet neon."
+      },
+      "image": "https://images.unsplash.com/photo-1551771279-b47900068e00?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "shanghai-10",
+      "name": {
+        "zh": "朱家角古镇",
+        "en": "Zhujiajiao Water Town"
+      },
+      "category": "water-town",
+      "description": {
+        "zh": "上海西郊的明清水乡,五孔放生桥下摇橹船穿行。",
+        "en": "A Ming-Qing water town on Shanghai's western edge, with rowing boats passing under a five-arch bridge."
+      },
+      "image": "https://images.unsplash.com/photo-1603384446936-5646a2481a36?w=1600&q=80&auto=format&fit=crop"
+    }
+  ],
+  "guide": {
+    "itinerary": [
+      {
+        "durationDays": 1,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "外滩到老城厢",
+              "en": "Bund to Old City"
+            },
+            "highlights": [
+              "The Bund",
+              "Yu Garden"
+            ],
+            "note": {
+              "zh": "上午外滩看浦东天际线，下午豫园假山石景，晚上乘轮渡横渡黄浦江。",
+              "en": "Morning on the Bund for the Pudong skyline, afternoon in Yu Garden's rockeries, night ferry across the Huangpu."
+            }
+          }
+        ]
+      },
+      {
+        "durationDays": 3,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "江河与天际线",
+              "en": "River and Skyline"
+            },
+            "highlights": [
+              "The Bund",
+              "Oriental Pearl Tower"
+            ],
+            "note": {
+              "zh": "漫步外滩滨江，黄昏过江登东方明珠玻璃廊俯瞰夜景。",
+              "en": "Walk the Bund promenade, then cross to Pudong and ride up the Oriental Pearl Tower's glass floor at dusk."
+            }
+          },
+          {
+            "day": 2,
+            "title": {
+              "zh": "园林与租界",
+              "en": "Gardens and Concessions"
+            },
+            "highlights": [
+              "Yu Garden",
+              "Wukang Road"
+            ],
+            "note": {
+              "zh": "上午豫园与城隍庙集市，下午梧桐树下的武康路喝咖啡看老洋房。",
+              "en": "Yu Garden and its bazaar in the morning, plane-tree lanes of Wukang Road with coffee in the afternoon."
+            }
+          },
+          {
+            "day": 3,
+            "title": {
+              "zh": "童话世界一日",
+              "en": "Magic Kingdom Day"
+            },
+            "highlights": [
+              "Shanghai Disneyland"
+            ],
+            "note": {
+              "zh": "全天留给迪士尼——开园前到场，提前预约城堡灯光秀。",
+              "en": "A full day at Shanghai Disneyland — arrive before rope drop and book the castle show early."
+            }
+          }
+        ]
+      }
+    ],
+    "transport": {
+      "title": {
+        "zh": "交通指南",
+        "en": "Getting There & Around"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "机场",
+            "en": "Airports"
+          },
+          "detail": {
+            "zh": "浦东(PVG)乘 430 公里/小时磁悬浮 40 分钟进城；虹桥(SHA)地铁 20 分钟。",
+            "en": "Pudong (PVG) is 40 minutes to town on the 430km/h maglev; Hongqiao (SHA) is 20 minutes by metro."
+          }
+        },
+        {
+          "label": {
+            "zh": "高铁",
+            "en": "High-speed rail"
+          },
+          "detail": {
+            "zh": "虹桥站发往北京(4.5h)、杭州(45min)、苏州(25min)，班次密集。",
+            "en": "Hongqiao station serves bullet trains to Beijing (4.5h), Hangzhou (45min) and Suzhou (25min)."
+          }
+        },
+        {
+          "label": {
+            "zh": "市内",
+            "en": "In the city"
+          },
+          "detail": {
+            "zh": "地铁覆盖全部景点 ¥3–7；打车方便。黄浦江轮渡 ¥2 直达外滩对岸。",
+            "en": "The metro covers everything for ¥3–7; Didi is plentiful. Ferries across the Huangpu cost ¥2."
+          }
+        }
+      ]
+    },
+    "food": {
+      "title": {
+        "zh": "美食清单",
+        "en": "What to Eat"
+      },
+      "intro": {
+        "zh": "上海的味道咸甜交融——小笼包的汤汁、红烧肉的糖色与葱油拌面的香气。",
+        "en": "Shanghai eats sweet and savoury at once — soup dumplings, red-braised pork and buttery scallion oil noodles."
+      },
+      "mustTry": [
+        {
+          "name": {
+            "zh": "小笼包",
+            "en": "Xiaolongbao"
+          },
+          "why": {
+            "zh": "皮薄汁足，鼎泰丰或本地老字号佳家汤包；先咬开小口吹凉再吸汤。",
+            "en": "Soupy pork dumplings from Din Tai Fung or local legends Jia Jia Tang Bao; bite the top first and sip."
+          }
+        },
+        {
+          "name": {
+            "zh": "生煎包",
+            "en": "Shengjianbao"
+          },
+          "why": {
+            "zh": "焦脆底壳与滚烫肉汁，老弄堂早餐的灵魂。",
+            "en": "Pan-fried buns with crispy bottoms and hot broth — a breakfast institution in the old lanes."
+          }
+        },
+        {
+          "name": {
+            "zh": "红烧肉",
+            "en": "Red-braised Pork"
+          },
+          "why": {
+            "zh": "油亮糖色的五花肉是本帮菜代表作，配一碗米饭最地道。",
+            "en": "Glossy, caramelised pork belly that defines Benbang cuisine; pair with rice at any local eatery."
+          }
+        }
+      ]
+    },
+    "practical": {
+      "title": {
+        "zh": "实用信息",
+        "en": "Good to Know"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "最佳季节",
+            "en": "Best time"
+          },
+          "detail": {
+            "zh": "3–5 月与 9–11 月最宜；避开 7–8 月高温与 1 月湿冷。",
+            "en": "March–May and September–November; avoid July–August heat and January chill."
+          }
+        },
+        {
+          "label": {
+            "zh": "门票预约",
+            "en": "Entry & tickets"
+          },
+          "detail": {
+            "zh": "迪士尼与上海博物馆需在线预约；外滩与武康路免费开放。",
+            "en": "Book Disneyland and the Shanghai Museum online; the Bund and Wukang Road are free."
+          }
+        },
+        {
+          "label": {
+            "zh": "支付",
+            "en": "Payments"
+          },
+          "detail": {
+            "zh": "支付宝/微信为主；酒店与大商场支持国际信用卡。",
+            "en": "Alipay/WeChat Pay dominate; international cards work at hotels and big malls."
+          }
+        },
+        {
+          "label": {
+            "zh": "网络",
+            "en": "Internet"
+          },
+          "detail": {
+            "zh": "漫游最省事；酒店 Wi-Fi 通常较快，部分海外网站可能受限。",
+            "en": "Roaming is easiest; hotel Wi-Fi is generally fast, some foreign sites may be blocked."
+          }
+        },
+        {
+          "label": {
+            "zh": "过境免签",
+            "en": "Visa-free transit"
+          },
+          "detail": {
+            "zh": "中国 240 小时过境免签覆盖多国旅客，出行前请确认适用条件与联程机票要求。",
+            "en": "China's 240-hour visa-free transit policy covers many nationalities — confirm your eligibility and onward-ticket rules before booking."
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,276 @@
+{
+  "id": "dest-beijing",
+  "slug": "beijing",
+  "cityName": {
+    "zh": "北京",
+    "en": "Beijing"
+  },
+  "coverImage": "https://images.unsplash.com/photo-99?w=2400&q=85",
+  "description": {
+    "zh": "北京简介",
+    "en": "Intro of Beijing."
+  },
+  "viewCount": 40000,
+  "attractions": [
+    {
+      "id": "beijing-01",
+      "name": {
+        "zh": "故宫",
+        "en": "Forbidden City"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "故宫简介",
+        "en": "Intro of Forbidden City."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "beijing-02",
+      "name": {
+        "zh": "慕田峪长城",
+        "en": "Mutianyu Great Wall"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "慕田峪长城简介",
+        "en": "Intro of Mutianyu Great Wall."
+      },
+      "image": "https://images.unsplash.com/photo-2?w=1600&q=85"
+    },
+    {
+      "id": "beijing-03",
+      "name": {
+        "zh": "天坛",
+        "en": "Temple of Heaven"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "天坛简介",
+        "en": "Intro of Temple of Heaven."
+      },
+      "image": "https://images.unsplash.com/photo-3?w=1600&q=85"
+    },
+    {
+      "id": "beijing-04",
+      "name": {
+        "zh": "颐和园",
+        "en": "Summer Palace"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "颐和园简介",
+        "en": "Imperial garden of Summer Palace."
+      },
+      "image": "https://images.unsplash.com/photo-4?w=1600&q=85"
+    },
+    {
+      "id": "beijing-05",
+      "name": {
+        "zh": "什刹海胡同",
+        "en": "Shichahai Hutongs"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "什刹海胡同简介",
+        "en": "Intro of Shichahai Hutongs."
+      },
+      "image": "https://images.unsplash.com/photo-5?w=1600&q=85"
+    },
+    {
+      "id": "beijing-06",
+      "name": {
+        "zh": "天安门广场",
+        "en": "Tiananmen Square"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "天安门广场简介",
+        "en": "Intro of Tiananmen Square."
+      },
+      "image": "https://images.unsplash.com/photo-6?w=1600&q=85"
+    },
+    {
+      "id": "beijing-07",
+      "name": {
+        "zh": "雍和宫",
+        "en": "Yonghe Temple"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "雍和宫简介",
+        "en": "Intro of Yonghe Temple."
+      },
+      "image": "https://images.unsplash.com/photo-7?w=1600&q=85"
+    },
+    {
+      "id": "beijing-08",
+      "name": {
+        "zh": "798艺术区",
+        "en": "798 Art Zone"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "798艺术区简介",
+        "en": "Intro of 798 Art Zone."
+      },
+      "image": "https://images.unsplash.com/photo-8?w=1600&q=85"
+    },
+    {
+      "id": "beijing-09",
+      "name": {
+        "zh": "景山公园",
+        "en": "Jingshan Park"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "景山公园简介",
+        "en": "Intro of Jingshan Park."
+      },
+      "image": "https://images.unsplash.com/photo-9?w=1600&q=85"
+    },
+    {
+      "id": "beijing-10",
+      "name": {
+        "zh": "恭王府",
+        "en": "Prince Gong Mansion"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "恭王府简介",
+        "en": "Intro of Prince Gong Mansion."
+      },
+      "image": "https://images.unsplash.com/photo-10?w=1600&q=85"
+    }
+  ],
+  "guide": {
+    "itinerary": [
+      {
+        "durationDays": 1,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "一日",
+              "en": "Day One"
+            },
+            "highlights": [
+              "Forbidden City",
+              "Mutianyu Great Wall"
+            ],
+            "note": {
+              "zh": "一。",
+              "en": "One."
+            }
+          }
+        ]
+      },
+      {
+        "durationDays": 3,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "三日一",
+              "en": "Day One of Three"
+            },
+            "highlights": [
+              "Forbidden City",
+              "Mutianyu Great Wall"
+            ],
+            "note": {
+              "zh": "三一。",
+              "en": "Three one."
+            }
+          },
+          {
+            "day": 2,
+            "title": {
+              "zh": "三日二",
+              "en": "Day Two of Three"
+            },
+            "highlights": [
+              "Mutianyu Great Wall"
+            ],
+            "note": {
+              "zh": "三二。",
+              "en": "Three two."
+            }
+          },
+          {
+            "day": 3,
+            "title": {
+              "zh": "三日三",
+              "en": "Day Three of Three"
+            },
+            "highlights": [
+              "Forbidden City"
+            ],
+            "note": {
+              "zh": "三三。",
+              "en": "Three three."
+            }
+          }
+        ]
+      }
+    ],
+    "transport": {
+      "title": {
+        "zh": "交通",
+        "en": "Transport"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "地铁",
+            "en": "Metro"
+          },
+          "detail": {
+            "zh": "地铁。",
+            "en": "Metro."
+          }
+        }
+      ]
+    },
+    "food": {
+      "title": {
+        "zh": "美食",
+        "en": "Food"
+      },
+      "intro": {
+        "zh": "美食。",
+        "en": "Food."
+      },
+      "mustTry": [
+        {
+          "name": {
+            "zh": "北京烤鸭",
+            "en": "Peking Duck"
+          },
+          "why": {
+            "zh": "好吃。",
+            "en": "Tasty."
+          }
+        }
+      ]
+    },
+    "practical": {
+      "title": {
+        "zh": "实用",
+        "en": "Practical"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "季节",
+            "en": "Season"
+          },
+          "detail": {
+            "zh": "春秋。",
+            "en": "Spring."
+          }
+        }
+      ]
+    }
+  }
+}

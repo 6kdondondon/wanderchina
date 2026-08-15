@@ -1,0 +1,256 @@
+{
+  "id": "dest-001",
+  "slug": "bad-guide",
+  "cityName": {
+    "zh": "缺板块城",
+    "en": "Missing Section City"
+  },
+  "coverImage": "https://images.unsplash.com/photo-1748180689500-3066301a942f?w=2400&q=85",
+  "description": {
+    "zh": "用于测试 guide 缺板块的夹具。",
+    "en": "Fixture for missing guide section validation."
+  },
+  "viewCount": 100,
+  "attractions": [
+    {
+      "id": "bg-01",
+      "name": {
+        "zh": "景点一",
+        "en": "Site One"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "bg-02",
+      "name": {
+        "zh": "景点二",
+        "en": "Site Two"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "二。",
+        "en": "Two."
+      },
+      "image": "https://images.unsplash.com/photo-2?w=1600&q=85"
+    },
+    {
+      "id": "bg-03",
+      "name": {
+        "zh": "景点三",
+        "en": "Site Three"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "三。",
+        "en": "Three."
+      },
+      "image": "https://images.unsplash.com/photo-3?w=1600&q=85"
+    },
+    {
+      "id": "bg-04",
+      "name": {
+        "zh": "景点四",
+        "en": "Site Four"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "四。",
+        "en": "Four."
+      },
+      "image": "https://images.unsplash.com/photo-4?w=1600&q=85"
+    },
+    {
+      "id": "bg-01-4",
+      "name": {
+        "zh": "景点一4",
+        "en": "Site One4"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "bg-01-5",
+      "name": {
+        "zh": "景点一5",
+        "en": "Site One5"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "bg-01-6",
+      "name": {
+        "zh": "景点一6",
+        "en": "Site One6"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "bg-01-7",
+      "name": {
+        "zh": "景点一7",
+        "en": "Site One7"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "bg-01-8",
+      "name": {
+        "zh": "景点一8",
+        "en": "Site One8"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    },
+    {
+      "id": "bg-01-9",
+      "name": {
+        "zh": "景点一9",
+        "en": "Site One9"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "一。",
+        "en": "One."
+      },
+      "image": "https://images.unsplash.com/photo-1?w=1600&q=85"
+    }
+  ],
+  "guide": {
+    "itinerary": [
+      {
+        "durationDays": 1,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "一日",
+              "en": "Day One"
+            },
+            "highlights": [
+              "景点一"
+            ],
+            "note": {
+              "zh": "一。",
+              "en": "One."
+            }
+          }
+        ]
+      },
+      {
+        "durationDays": 3,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "三日第一天",
+              "en": "Day One of Three"
+            },
+            "highlights": [
+              "景点二"
+            ],
+            "note": {
+              "zh": "二。",
+              "en": "Two."
+            }
+          },
+          {
+            "day": 2,
+            "title": {
+              "zh": "三日第二天",
+              "en": "Day Two of Three"
+            },
+            "highlights": [
+              "景点三"
+            ],
+            "note": {
+              "zh": "三。",
+              "en": "Three."
+            }
+          },
+          {
+            "day": 3,
+            "title": {
+              "zh": "三日第三天",
+              "en": "Day Three of Three"
+            },
+            "highlights": [
+              "景点四"
+            ],
+            "note": {
+              "zh": "四。",
+              "en": "Four."
+            }
+          }
+        ]
+      }
+    ],
+    "food": {
+      "title": {
+        "zh": "美食",
+        "en": "Food"
+      },
+      "intro": {
+        "zh": "吃。",
+        "en": "Eat."
+      },
+      "mustTry": [
+        {
+          "name": {
+            "zh": "菜一",
+            "en": "Dish One"
+          },
+          "why": {
+            "zh": "好吃。",
+            "en": "Tasty."
+          }
+        }
+      ]
+    },
+    "practical": {
+      "title": {
+        "zh": "实用",
+        "en": "Practical"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "一",
+            "en": "One"
+          },
+          "detail": {
+            "zh": "一。",
+            "en": "One."
+          }
+        }
+      ]
+    }
+  }
+}

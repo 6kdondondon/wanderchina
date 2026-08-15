@@ -1,0 +1,41 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: wanderchina-server
+  datasource:
+    url: jdbc:mysql://localhost:3306/wanderchina?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: ${DB_USERNAME:root}
+    password: ${DB_PASSWORD:}
+    driver-class-name: com.mysql.cj.jdbc.Driver
+  jpa:
+    hibernate:
+      ddl-auto: update
+    open-in-view: false
+  mvc:
+    # 未匹配路由抛 NoHandlerFoundException，交由统一错误处理器返回 JSON 404
+    throw-exception-if-no-handler-found: true
+  web:
+    resources:
+      # 纯 REST 服务，禁用静态资源映射，避免 whitelabel 错误页
+      add-mappings: false
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+
+ai:
+  deepseek:
+    base-url: https://api.deepseek.com
+    # key 必须通过环境变量 DEEPSEEK_API_KEY 注入，严禁硬编码
+    api-key: ${DEEPSEEK_API_KEY:}
+    model: deepseek-chat
+    timeout-seconds: 60
+    max-tokens: 1024
+    temperature: 0.7
+  rate-limit:
+    guest-daily: 20
+    user-daily: 100

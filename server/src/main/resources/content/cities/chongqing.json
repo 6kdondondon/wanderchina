@@ -1,0 +1,357 @@
+{
+  "id": "dest-007",
+  "slug": "chongqing",
+  "cityName": {
+    "zh": "重庆",
+    "en": "Chongqing"
+  },
+  "coverImage": "https://images.unsplash.com/photo-1771931548687-6ce04ce77bc4?w=2400&q=85&auto=format&fit=crop",
+  "description": {
+    "zh": "8D 魔幻山城，轻轨穿楼、索道跨江，夜景与火锅一样滚烫。",
+    "en": "An '8D' mountain city of monorails through buildings and cable cars over the Yangtze — its nights glow as hot as its hotpot."
+  },
+  "viewCount": 47900,
+  "attractions": [
+    {
+      "id": "chongqing-01",
+      "name": {
+        "zh": "洪崖洞",
+        "en": "Hongya Cave"
+      },
+      "category": "urban",
+      "description": {
+        "zh": "十一层吊脚楼依崖而建，夜幕下金光璀璨，俯瞰嘉陵江。",
+        "en": "An 11-storey stilt-house complex glowing gold at night, layered down a cliff above the Jialing River."
+      },
+      "image": "https://images.unsplash.com/photo-1771931548687-6ce04ce77bc4?w=1600&q=85"
+    },
+    {
+      "id": "chongqing-02",
+      "name": {
+        "zh": "磁器口",
+        "en": "Ciqikou"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "明清临江古镇，石板窄巷间瓷器铺与冒菜小店密布。",
+        "en": "A Ming-Qing riverside town of narrow flagstone lanes, porcelain shops and maocai hotpot stalls."
+      },
+      "image": "https://images.unsplash.com/photo-1707635571353-4e4d15f32bb0?w=1600&q=85"
+    },
+    {
+      "id": "chongqing-03",
+      "name": {
+        "zh": "解放碑",
+        "en": "Jiefangbei"
+      },
+      "category": "urban",
+      "description": {
+        "zh": "城市中心地标，抗战胜利纪念碑被霓虹商圈环抱。",
+        "en": "The city's downtown landmark — a war-victory monument surrounded by neon malls and the best night views."
+      },
+      "image": "https://images.unsplash.com/photo-1786397390922-f0f50d6ee0b4?w=1600&q=85"
+    },
+    {
+      "id": "chongqing-04",
+      "name": {
+        "zh": "长江索道",
+        "en": "Yangtze Cableway"
+      },
+      "category": "urban",
+      "description": {
+        "zh": "全长 1166 米的跨江索道，自 1987 年起在渝中与南岸间飞行。",
+        "en": "A 1,166 m cable car gliding over the Yangtze from Yuzhong to Nan'an — a flying bus ride since 1987."
+      },
+      "image": "https://images.unsplash.com/photo-1690135507670-40384e93f5a8?w=1600&q=85"
+    },
+    {
+      "id": "chongqing-05",
+      "name": {
+        "zh": "李子坝",
+        "en": "Liziba Monorail"
+      },
+      "category": "urban",
+      "description": {
+        "zh": "轻轨列车穿楼而过的奇观，8D 魔幻城市的代表作。",
+        "en": "Chongqing's famous monorail slicing straight through a residential building — an 8D-city spectacle."
+      },
+      "image": "https://images.unsplash.com/photo-1676107983281-3ea532a7c5f7?w=1600&q=85"
+    },
+    {
+      "id": "chongqing-06",
+      "name": {
+        "zh": "武隆天生三桥",
+        "en": "Wulong Three Natural Bridges"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "三座天然石桥横跨天坑，世界自然遗产武隆喀斯特核心。",
+        "en": "Three natural stone bridges spanning a sinkhole — the core of Wulong Karst World Heritage."
+      },
+      "image": "https://images.unsplash.com/photo-1660732603042-d47a5732b28e?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "chongqing-07",
+      "name": {
+        "zh": "南山一棵树观景台",
+        "en": "Nanshan Viewing Platform"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "南山半山腰的夜景圣殿，正对渝中半岛灯火。",
+        "en": "A night-view shrine halfway up Nanshan, facing the blazing Yuzhong peninsula."
+      },
+      "image": "https://images.unsplash.com/photo-1701378314478-8fbba6e84161?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "chongqing-08",
+      "name": {
+        "zh": "鹅岭二厂文创园",
+        "en": "E'ling Second Factory"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "印钞厂改造的文创园，天台可看两江夜景。",
+        "en": "A banknote factory turned creative park, with rooftops over the two rivers at night."
+      },
+      "image": "https://images.unsplash.com/photo-1723242015835-9a53945566ea?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "chongqing-09",
+      "name": {
+        "zh": "十八梯传统风貌区",
+        "en": "Shibati Traditional Area"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "连接上下半城的青石梯坎，旧重庆生活的速写册。",
+        "en": "The flagstone stairway between upper and lower town — a sketchbook of old Chongqing life."
+      },
+      "image": "https://images.unsplash.com/photo-1700593953168-43fb16455318?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "chongqing-10",
+      "name": {
+        "zh": "大足石刻",
+        "en": "Dazu Rock Carvings"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "世界遗产石窟，千手观音与宋代市井生活刻在崖壁。",
+        "en": "World Heritage grottoes, a thousand-hand Guanyin and Song daily life carved into the cliffs."
+      },
+      "image": "https://images.unsplash.com/photo-1713870343866-d3f17edceafb?w=1600&q=80&auto=format&fit=crop"
+    }
+  ],
+  "guide": {
+    "itinerary": [
+      {
+        "durationDays": 1,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "魔幻山城一日",
+              "en": "8D City in a Day"
+            },
+            "highlights": [
+              "Hongya Cave",
+              "Yangtze Cableway"
+            ],
+            "note": {
+              "zh": "白天乘长江索道横渡大江，入夜到洪崖洞对岸看金殿吊脚楼点灯。",
+              "en": "Ride the Yangtze Cableway by day, then cross the river at night for Hongya Cave's golden stilt houses lighting up."
+            }
+          }
+        ]
+      },
+      {
+        "durationDays": 3,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "渝中经典",
+              "en": "Yuzhong Classics"
+            },
+            "highlights": [
+              "Jiefangbei",
+              "Yangtze Cableway"
+            ],
+            "note": {
+              "zh": "解放碑商圈逛吃后，乘长江索道飞越大江看两岸灯火。",
+              "en": "Graze the malls around Jiefangbei, then glide over the Yangtze on the cableway as the riverfront lights up."
+            }
+          },
+          {
+            "day": 2,
+            "title": {
+              "zh": "穿楼与古镇",
+              "en": "Monorails and Old Towns"
+            },
+            "highlights": [
+              "Liziba Monorail",
+              "Ciqikou"
+            ],
+            "note": {
+              "zh": "上午李子坝看轻轨穿楼，下午磁器口石板巷吃麻花。",
+              "en": "Watch the monorail thread through a building at Liziba, then wander Ciqikou's flagstone lanes for ma hua twists."
+            }
+          },
+          {
+            "day": 3,
+            "title": {
+              "zh": "洪崖洞夜色",
+              "en": "Hongya by Night"
+            },
+            "highlights": [
+              "Hongya Cave"
+            ],
+            "note": {
+              "zh": "白天休息或续探，傍晚到千厮门大桥拍洪崖洞全景，收尾一顿火锅。",
+              "en": "Take it slow by day; at dusk shoot Hongya Cave from the Qiansimen Bridge and close with a hotpot."
+            }
+          }
+        ]
+      }
+    ],
+    "transport": {
+      "title": {
+        "zh": "交通指南",
+        "en": "Getting There & Around"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "机场",
+            "en": "Airports"
+          },
+          "detail": {
+            "zh": "江北机场(CKG)地铁 10 号线约 50 分钟进城；晚班机建议直接打车。",
+            "en": "Jiangbei airport (CKG) is about 50 minutes to town on metro line 10; hail a cab for late arrivals."
+          }
+        },
+        {
+          "label": {
+            "zh": "高铁",
+            "en": "High-speed rail"
+          },
+          "detail": {
+            "zh": "重庆北/西站直达成都(1h)、西安；山地城市轨道站与地面落差大，预留换乘时间。",
+            "en": "Chongqing North/West link to Chengdu (1h) and Xi'an; stations sit deep in the hillside — allow time for transfers."
+          }
+        },
+        {
+          "label": {
+            "zh": "市内",
+            "en": "In the city"
+          },
+          "detail": {
+            "zh": "轻轨 2/3 号线本身是观光线；过江除索道还有轮渡，上下坡多备体力。",
+            "en": "Monorail lines 2 and 3 are sightseeing in themselves; ferries also cross the river — and bring stamina for the hills."
+          }
+        }
+      ]
+    },
+    "food": {
+      "title": {
+        "zh": "美食清单",
+        "en": "What to Eat"
+      },
+      "intro": {
+        "zh": "重庆的夜晚属于火锅——九宫格红汤翻滚，小面与酸辣粉则承包白天。",
+        "en": "Chongqing's nights belong to hotpot — nine-grid red broth at full boil — while xiaomian noodles own the daytime."
+      },
+      "mustTry": [
+        {
+          "name": {
+            "zh": "重庆火锅",
+            "en": "Chongqing Hotpot"
+          },
+          "why": {
+            "zh": "牛油九宫格配毛肚鸭肠，香油蒜泥碟解辣；本地老店越破越香。",
+            "en": "Nine-grid beef-tallow broth with tripe and duck intestine, tamed by sesame-oil dip — the grubbier the place, the better."
+          }
+        },
+        {
+          "name": {
+            "zh": "重庆小面",
+            "en": "Chongqing Xiaomian"
+          },
+          "why": {
+            "zh": "麻辣小面二两起步，浇头随意加，是山城人的早餐信仰。",
+            "en": "A bowl of chilli-oil noodles is the city's breakfast faith — order 'two liang' and pile on toppings."
+          }
+        },
+        {
+          "name": {
+            "zh": "磁器口麻花",
+            "en": "Ciqikou Ma Hua"
+          },
+          "why": {
+            "zh": "陈麻花现炸现卖，椒盐味与冰糖味都值得排队。",
+            "en": "Twisted dough fried on the spot at Chen Ma Hua — the salt-and-pepper and rock-sugar flavours justify the queue."
+          }
+        }
+      ]
+    },
+    "practical": {
+      "title": {
+        "zh": "实用信息",
+        "en": "Good to Know"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "最佳季节",
+            "en": "Best time"
+          },
+          "detail": {
+            "zh": "3–5 月与 10–11 月宜人；夏天酷热多雾，夜景反而通透。",
+            "en": "March–May and October–November are pleasant; summer is scorching and hazy, though night views stay clear."
+          }
+        },
+        {
+          "label": {
+            "zh": "门票预约",
+            "en": "Entry & tickets"
+          },
+          "detail": {
+            "zh": "长江索道扫码排队即可；洪崖洞免费但周末人潮拥挤，错峰前往。",
+            "en": "The cableway is walk-up with a QR code; Hongya Cave is free but packed on weekends — go off-peak."
+          }
+        },
+        {
+          "label": {
+            "zh": "支付",
+            "en": "Payments"
+          },
+          "detail": {
+            "zh": "支付宝/微信全覆盖，索道与轻轨扫码乘车。",
+            "en": "Alipay/WeChat Pay everywhere, including cableway and monorail fares."
+          }
+        },
+        {
+          "label": {
+            "zh": "网络",
+            "en": "Internet"
+          },
+          "detail": {
+            "zh": "漫游或机场本地 SIM；洪崖洞人多处信号可能拥挤。",
+            "en": "Roaming or an airport SIM; signal can thin out in the Hongya crowds."
+          }
+        },
+        {
+          "label": {
+            "zh": "过境免签",
+            "en": "Visa-free transit"
+          },
+          "detail": {
+            "zh": "中国 240 小时过境免签覆盖多国旅客，出行前请确认适用条件与联程机票要求。",
+            "en": "China's 240-hour visa-free transit policy covers many nationalities — confirm your eligibility and onward-ticket rules before booking."
+          }
+        }
+      ]
+    }
+  }
+}

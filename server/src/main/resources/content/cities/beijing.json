@@ -1,0 +1,357 @@
+{
+  "id": "dest-001",
+  "slug": "beijing",
+  "cityName": {
+    "zh": "北京",
+    "en": "Beijing"
+  },
+  "coverImage": "https://images.unsplash.com/photo-1748180689500-3066301a942f?w=2400&q=85&auto=format&fit=crop",
+  "description": {
+    "zh": "六朝古都，紫禁城与长城所在，胡同里藏着老北京的烟火气。",
+    "en": "An ancient capital where the Forbidden City and the Great Wall meet the living lanes of hutong life."
+  },
+  "viewCount": 128400,
+  "attractions": [
+    {
+      "id": "beijing-01",
+      "name": {
+        "zh": "故宫",
+        "en": "Forbidden City"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "占地 72 万平方米的宫城，明清二十四位皇帝在此执政近五百年。",
+        "en": "A 720,000 m² walled palace where 24 Ming and Qing emperors ruled for nearly 500 years."
+      },
+      "image": "https://images.unsplash.com/photo-1748180689500-3066301a942f?w=1600&q=85"
+    },
+    {
+      "id": "beijing-02",
+      "name": {
+        "zh": "慕田峪长城",
+        "en": "Mutianyu Great Wall"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "23 座敌楼串起 5.4 公里山脊,外国游客最偏爱的长城段落。",
+        "en": "Twenty-three watchtowers strung along 5.4 km of ridge — the Great Wall section international travellers love most."
+      },
+      "image": "https://images.unsplash.com/photo-1508804185872-d7badad00f7d?w=1600&q=85"
+    },
+    {
+      "id": "beijing-03",
+      "name": {
+        "zh": "天坛",
+        "en": "Temple of Heaven"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "十五世纪祭天建筑群，以三重檐蓝瓦祈年殿闻名。",
+        "en": "A 15th-century altar complex where emperors prayed for good harvests, crowned by the blue-tiled Hall of Prayer."
+      },
+      "image": "https://images.unsplash.com/photo-1743343109188-8ed30d92ca78?w=1600&q=85"
+    },
+    {
+      "id": "beijing-04",
+      "name": {
+        "zh": "颐和园",
+        "en": "Summer Palace"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "环绕昆明湖的皇家园林，长廊、石舫与万寿山相映。",
+        "en": "Imperial gardens wrapped around Kunming Lake — a lakeside promenade, marble boat and hilltop pagoda vistas."
+      },
+      "image": "https://images.unsplash.com/photo-1573657860396-d7b1656adc53?w=1600&q=85"
+    },
+    {
+      "id": "beijing-05",
+      "name": {
+        "zh": "什刹海胡同",
+        "en": "Shichahai Hutongs"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "三片湖面与灰砖胡同相连,四合院、三轮车与冰场共存。",
+        "en": "Three lakes stitched together by grey-brick hutongs, alive with courtyard homes, rickshaws and a winter ice rink."
+      },
+      "image": "https://images.unsplash.com/photo-1681690519070-9b9705419080?w=1600&q=85"
+    },
+    {
+      "id": "beijing-06",
+      "name": {
+        "zh": "天安门广场",
+        "en": "Tiananmen Square"
+      },
+      "category": "landmark",
+      "description": {
+        "zh": "世界最大城市广场之一,每天清晨的升旗仪式庄严准时。",
+        "en": "One of the world's largest urban squares, with a solemn flag-raising ceremony every dawn."
+      },
+      "image": "https://images.unsplash.com/photo-1547981609-4b6bfe67ca0b?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "beijing-07",
+      "name": {
+        "zh": "雍和宫",
+        "en": "Yonghe Temple"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "王府改建的藏传佛教寺院,藏着 26 米高的白檀木大佛。",
+        "en": "A prince's mansion turned Tibetan Buddhist lamasery, home to a 26-metre white sandalwood Buddha."
+      },
+      "image": "https://images.unsplash.com/photo-1590301729964-23833732ee04?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "beijing-08",
+      "name": {
+        "zh": "798 艺术区",
+        "en": "798 Art Zone"
+      },
+      "category": "art",
+      "description": {
+        "zh": "包豪斯厂房里的画廊与咖啡馆,北京最松弛的当代艺术街区。",
+        "en": "Galleries and cafés in Bauhaus factory halls — Beijing's most relaxed contemporary art district."
+      },
+      "image": "https://images.unsplash.com/photo-1587825338028-f1d568e0dbb3?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "beijing-09",
+      "name": {
+        "zh": "景山公园",
+        "en": "Jingshan Park"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "两块钱门票,换整座紫禁城的金色屋顶与一场日落。",
+        "en": "A two-yuan ticket for every golden roof of the Forbidden City and a full sunset."
+      },
+      "image": "https://images.unsplash.com/photo-1624653026201-3b1f45742576?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "beijing-10",
+      "name": {
+        "zh": "恭王府",
+        "en": "Prince Gong's Mansion"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "和珅旧邸与恭亲王府,「一座恭王府,半部清代史」。",
+        "en": "Former home of Heshen and Prince Gong — one mansion holds half the Qing dynasty's story."
+      },
+      "image": "https://images.unsplash.com/photo-1604844252839-f9c364adacdd?w=1600&q=80&auto=format&fit=crop"
+    }
+  ],
+  "guide": {
+    "itinerary": [
+      {
+        "durationDays": 1,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "古都精华一日",
+              "en": "Imperial Beijing in a Day"
+            },
+            "highlights": [
+              "Forbidden City",
+              "Temple of Heaven"
+            ],
+            "note": {
+              "zh": "赶在开门前进故宫避开人潮，午后南下天坛看夕阳下的祈年殿。两处均需提前在线购票，入园需护照。",
+              "en": "Start at the Forbidden City before the crowds, then head south to the Temple of Heaven for a late-afternoon stroll. Book both tickets online in advance — passports required for entry."
+            }
+          }
+        ]
+      },
+      {
+        "durationDays": 3,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "紫禁城与胡同",
+              "en": "The Imperial Core"
+            },
+            "highlights": [
+              "Forbidden City",
+              "Shichahai Hutongs"
+            ],
+            "note": {
+              "zh": "上午紫禁城，傍晚到什刹海钻胡同，黄昏时骑三轮车绕湖一圈。",
+              "en": "Morning in the Forbidden City, then lose yourself in the hutong alleys of Shichahai with a rickshaw ride at dusk."
+            }
+          },
+          {
+            "day": 2,
+            "title": {
+              "zh": "长城一日",
+              "en": "Great Wall Day Trip"
+            },
+            "highlights": [
+              "Mutianyu Great Wall"
+            ],
+            "note": {
+              "zh": "乘旅游列车或包车前往慕田峪，七点前出发避开旅行团，备好水与防风外套。",
+              "en": "Take the tourist train or a private transfer to Mutianyu. Leave by 7am to beat the tour groups; bring water and a windbreaker."
+            }
+          },
+          {
+            "day": 3,
+            "title": {
+              "zh": "祭坛与园林",
+              "en": "Temples and Gardens"
+            },
+            "highlights": [
+              "Temple of Heaven",
+              "Summer Palace"
+            ],
+            "note": {
+              "zh": "清晨去天坛看晨练太极，下午到颐和园沿昆明湖漫步，登万寿山看晚霞。",
+              "en": "Catch the morning tai chi at the Temple of Heaven, then spend the afternoon strolling Kunming Lake at the Summer Palace."
+            }
+          }
+        ]
+      }
+    ],
+    "transport": {
+      "title": {
+        "zh": "交通指南",
+        "en": "Getting There & Around"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "机场",
+            "en": "Airports"
+          },
+          "detail": {
+            "zh": "大兴(PKX)与首都(PEK)机场均有地铁快线与机场快轨直达市区，单程约一小时。",
+            "en": "Daxing (PKX) and Capital (PEK) airports are linked to the centre by the Airport Express and metro lines — budget about an hour either way."
+          }
+        },
+        {
+          "label": {
+            "zh": "高铁",
+            "en": "High-speed rail"
+          },
+          "detail": {
+            "zh": "北京南站发往上海、西安的高铁约 4.5 小时，用 12306 官方应用或 trip.com 订票。",
+            "en": "Beijing South serves bullet trains to Shanghai (4.5h) and Xi'an (4.5h); book via the official 12306 app or trip.com."
+          }
+        },
+        {
+          "label": {
+            "zh": "市内",
+            "en": "In the city"
+          },
+          "detail": {
+            "zh": "地铁覆盖本页全部景点，单程 ¥3–9；用交通卡或支付宝/微信乘车码，打车便宜但高峰期拥堵。",
+            "en": "The metro covers every site on this page for ¥3–9 a ride. Pay with a transport card or contactless via Alipay/WeChat. Didi rides are cheap but traffic is slow."
+          }
+        }
+      ]
+    },
+    "food": {
+      "title": {
+        "zh": "美食清单",
+        "en": "What to Eat"
+      },
+      "intro": {
+        "zh": "北京的餐桌同时属于宫廷与街头——桌前片鸭的仪式感与胡同里的现烙煎饼。",
+        "en": "Beijing's table is imperial and street-level at once — roast duck carved tableside, hand-pulled noodles in smoky lanes."
+      },
+      "mustTry": [
+        {
+          "name": {
+            "zh": "北京烤鸭",
+            "en": "Peking Duck"
+          },
+          "why": {
+            "zh": "果木挂炉烤出酥皮嫩肉，四季民福与大董的出品稳定；独自前往点半只即可。",
+            "en": "Wood-fired ovens at Siji Minfu or Dadong give crackling skin and tender meat; order a half duck if solo."
+          }
+        },
+        {
+          "name": {
+            "zh": "炸酱面",
+            "en": "Zhajiang Noodles"
+          },
+          "why": {
+            "zh": "粗面配甜面酱与脆萝卜丝，是北京人最日常的一碗。",
+            "en": "Thick wheat noodles under a fermented soybean paste with crunchy radish — the city's favourite cheap lunch."
+          }
+        },
+        {
+          "name": {
+            "zh": "煎饼果子",
+            "en": "Jianbing"
+          },
+          "why": {
+            "zh": "鸡蛋、薄脆与甜面酱裹出的街头早餐，从清晨小摊现买现吃。",
+            "en": "A street-stand breakfast crepe with egg, crispy cracker and hoisin; grab one hot from a morning vendor."
+          }
+        }
+      ]
+    },
+    "practical": {
+      "title": {
+        "zh": "实用信息",
+        "en": "Good to Know"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "最佳季节",
+            "en": "Best time"
+          },
+          "detail": {
+            "zh": "4–5 月与 9–10 月天晴温宜；冬季寒冷，但雪后紫禁城屋顶极美。",
+            "en": "April–May and September–October bring clear skies and mild days. Winter is cold but the palace roofs under snow are worth it."
+          }
+        },
+        {
+          "label": {
+            "zh": "门票预约",
+            "en": "Entry & tickets"
+          },
+          "detail": {
+            "zh": "故宫与长城需护照实名在线预约，旺季提前数日售罄。",
+            "en": "Book the Forbidden City and the Wall online with your passport; most sites sell out days ahead in peak season."
+          }
+        },
+        {
+          "label": {
+            "zh": "支付",
+            "en": "Payments"
+          },
+          "detail": {
+            "zh": "信用卡极少通用，落地前给支付宝/微信绑定国际卡，或备少量现金。",
+            "en": "Cards rarely work. Set up Alipay or WeChat Pay with an international card before you land, or carry cash."
+          }
+        },
+        {
+          "label": {
+            "zh": "网络",
+            "en": "Internet"
+          },
+          "detail": {
+            "zh": "漫游可直接用；本地 SIM 需护照实名。多数酒店 Wi-Fi 无需梯子，但海外应用可能受限。",
+            "en": "Roaming works; local SIMs need a passport. Many hotels offer VPN-free Wi-Fi but foreign apps may be blocked."
+          }
+        },
+        {
+          "label": {
+            "zh": "过境免签",
+            "en": "Visa-free transit"
+          },
+          "detail": {
+            "zh": "中国 240 小时过境免签覆盖多国旅客，出行前请确认适用条件与联程机票要求。",
+            "en": "China's 240-hour visa-free transit policy covers many nationalities — confirm your eligibility and onward-ticket rules before booking."
+          }
+        }
+      ]
+    }
+  }
+}

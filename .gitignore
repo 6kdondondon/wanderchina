@@ -1,0 +1,38 @@
+# 依赖
+node_modules/
+vendor/
+
+# 构建产物
+dist/
+build/
+out/
+coverage/
+
+# Java / Maven
+target/
+
+# Next.js
+.next/
+tsconfig.tsbuildinfo
+
+# 环境与密钥
+.env
+.env.*
+!.env.example
+*.local
+
+# 日志与缓存
+*.log
+.cache/
+.tmp/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+
+# 注意：.qoder/ 中的报告与反馈是项目资产，应纳入版本管理，勿忽略

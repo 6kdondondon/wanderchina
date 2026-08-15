@@ -1,0 +1,34 @@
+schema: spec-driven
+
+# Project context
+# This is shown to AI when creating artifacts.
+context: |
+  my-first-project 是 AI 编码开发项目骨架，融合 Harness（生命周期治理）、OpenSpec（规格驱动）、Superpowers（技能驱动工程方法）三大理念。
+  Tech stack:
+    - 后端 server/：Spring Boot 4.1.x + Java 21 + Maven 单模块，纯 REST JSON API（starter-web/actuator/test），无数据库与模板引擎；内容为 classpath JSON 文件（resources/content/cities/），启动时 fail-fast 加载进内存
+    - 前端 web/：Next.js 16 App Router + TypeScript + Tailwind CSS，dev 环境经 rewrites 代理 /api/* 至 http://localhost:8080
+    版本管理：Git。
+  Conventions:
+    - 先规格后代码：新功能先在 openspec/changes/ 落提案，经确认后实现
+    - 测试先行：TDD 的 RED-GREEN-REFACTOR，禁止未失败测试先行实现
+    - 提交信息：type(scope): subject
+    - 简单性优先：YAGNI 与 DRY
+
+# Per-artifact rules
+rules:
+  proposal:
+    - 写清为什么做、改什么、影响范围
+    - 复杂变更必须包含 design.md
+  tasks:
+    - 任务拆解为 2-5 分钟可完成的原子步骤，每项注明验收标准
+
+# Per-operation guidance
+operations:
+  apply:
+    guidance:
+      - 实现遵循 TDD：先写失败测试到 tests/，再写最小实现到 src/
+      - 每任务完成后做两阶段评审（规格符合性、代码质量）
+  archive:
+    guidance:
+      - 归档前对照 verification-before-completion 清单验证
+      - 归档结果同步沉淀到 .qoder/reports/

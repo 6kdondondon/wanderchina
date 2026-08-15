@@ -1,0 +1,357 @@
+{
+  "id": "dest-003",
+  "slug": "guilin",
+  "cityName": {
+    "zh": "桂林",
+    "en": "Guilin"
+  },
+  "coverImage": "https://images.unsplash.com/photo-1528127269322-539801943592?w=2400&q=85&auto=format&fit=crop",
+  "description": {
+    "zh": "喀斯特峰林环抱的山水之城，漓江与龙脊梯田勾勒出中国最经典的田园画卷。",
+    "en": "A karst-peak wonderland where the Li River and Longji terraces paint China's most iconic landscape."
+  },
+  "viewCount": 87500,
+  "attractions": [
+    {
+      "id": "guilin-01",
+      "name": {
+        "zh": "漓江",
+        "en": "Li River"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "桂林至阳朔 83 公里江段，喀斯特峰林倒映水中，正是二十元纸币背面风景。",
+        "en": "The 83 km stretch from Guilin to Yangshuo, where karst peaks rise from the water in a scene printed on the ¥20 note."
+      },
+      "image": "https://images.unsplash.com/photo-1701609969597-d2e4aa955790?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "guilin-02",
+      "name": {
+        "zh": "象鼻山",
+        "en": "Elephant Trunk Hill"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "桂林城徽，山形如巨象俯身漓江饮水。",
+        "en": "The city's emblem — a limestone hill arched like an elephant drinking from the Li River."
+      },
+      "image": "https://images.unsplash.com/photo-1702266888836-e7969c65acc8?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "guilin-03",
+      "name": {
+        "zh": "阳朔",
+        "en": "Yangshuo"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "峰林环抱的田园小镇，遇龙河竹筏与攀岩胜地。",
+        "en": "A karst wonderland of rice paddies, bamboo-raft trips and rock climbing amid the peaks."
+      },
+      "image": "https://images.unsplash.com/photo-1741354565751-6dd712cae057?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "guilin-04",
+      "name": {
+        "zh": "龙脊梯田",
+        "en": "Longji Rice Terraces"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "数百年开垦的梯田如龙鳞叠上山巅，秋日金黄、春日灌水如镜。",
+        "en": "Centuries-old terraces stacked like dragon scales up the hills, golden in autumn and mirror-bright when flooded in spring."
+      },
+      "image": "https://images.unsplash.com/photo-1537531383496-f4749b8032cf?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "guilin-05",
+      "name": {
+        "zh": "遇龙河",
+        "en": "Yulong River"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "漓江支流，竹筏漂流穿行稻田、水牛与古石桥之间。",
+        "en": "A quiet Li River tributary for bamboo-raft drifting past rice fields, water buffalo and ancient stone bridges."
+      },
+      "image": "https://images.unsplash.com/photo-1536585806558-81c7ea4d393d?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "guilin-06",
+      "name": {
+        "zh": "兴坪古镇",
+        "en": "Xingping Ancient Town"
+      },
+      "category": "water-town",
+      "description": {
+        "zh": "20 元人民币背景取景地，老寨山顶看漓江大湾。",
+        "en": "The 20-yuan-note backdrop, with the Li River's great bend seen from Laozhai Mountain."
+      },
+      "image": "https://images.unsplash.com/photo-1741354563315-d28f7aa63cf5?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "guilin-07",
+      "name": {
+        "zh": "芦笛岩",
+        "en": "Reed Flute Cave"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "百万年钟乳石洞，雪山倒影与唐代题记闻名。",
+        "en": "A million-year cave of stalactites, famed for its snow-mountain reflection and Tang inscriptions."
+      },
+      "image": "https://images.unsplash.com/photo-1517248980687-80aa4dfd5218?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "guilin-08",
+      "name": {
+        "zh": "两江四湖",
+        "en": "Two Rivers & Four Lakes"
+      },
+      "category": "nature",
+      "description": {
+        "zh": "环绕桂林城的水系夜游，一水抱城流。",
+        "en": "A night-cruise waterway ringing the city — one river embracing Guilin."
+      },
+      "image": "https://images.unsplash.com/photo-1599703277928-054fc3e538fd?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "guilin-09",
+      "name": {
+        "zh": "日月双塔",
+        "en": "Sun & Moon Pagodas"
+      },
+      "category": "landmark",
+      "description": {
+        "zh": "杉湖心的金银双塔，水下通道相连。",
+        "en": "Gold and silver twin pagodas in Shanhu Lake, joined by an underwater passage."
+      },
+      "image": "https://images.unsplash.com/photo-1598093374371-73cd2e0d190a?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "guilin-10",
+      "name": {
+        "zh": "印象·刘三姐",
+        "en": "Impression Liu Sanjie"
+      },
+      "category": "performance",
+      "description": {
+        "zh": "以漓江山水为舞台的实景演出，演员多为当地渔民。",
+        "en": "A landscape live show staged on the Li River itself, cast mostly from local fishermen."
+      },
+      "image": "https://images.unsplash.com/photo-1636964886908-7b28097bc746?w=1600&q=80&auto=format&fit=crop"
+    }
+  ],
+  "guide": {
+    "itinerary": [
+      {
+        "durationDays": 1,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "漓江精华一日",
+              "en": "Li River Highlights"
+            },
+            "highlights": [
+              "Li River",
+              "Elephant Trunk Hill"
+            ],
+            "note": {
+              "zh": "清晨象鼻山看晨雾，随后乘船顺流而下，在喀斯特峰林间穿行。",
+              "en": "See Elephant Trunk Hill in the morning mist, then board a cruise downriver through the karst peaks."
+            }
+          }
+        ]
+      },
+      {
+        "durationDays": 3,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "城徽与江行",
+              "en": "The Emblem and the River"
+            },
+            "highlights": [
+              "Elephant Trunk Hill",
+              "Li River"
+            ],
+            "note": {
+              "zh": "上午象鼻山，下午乘船或竹筏游漓江精华段，晚宿阳朔。",
+              "en": "Elephant Trunk Hill in the morning, then a boat or raft on the Li River's prime stretch — overnight in Yangshuo."
+            }
+          },
+          {
+            "day": 2,
+            "title": {
+              "zh": "阳朔田园",
+              "en": "Yangshuo Countryside"
+            },
+            "highlights": [
+              "Yangshuo",
+              "Yulong River"
+            ],
+            "note": {
+              "zh": "遇龙河竹筏漂流后，租电动车穿行稻田与峰林之间的乡道。",
+              "en": "Drift the Yulong River on a bamboo raft, then rent an e-scooter for the country lanes between rice fields and peaks."
+            }
+          },
+          {
+            "day": 3,
+            "title": {
+              "zh": "龙脊梯田",
+              "en": "Dragon's Backbone Terraces"
+            },
+            "highlights": [
+              "Longji Rice Terraces"
+            ],
+            "note": {
+              "zh": "驱车两小时上龙脊，徒步山间小路，夜宿瑶寨看星空。",
+              "en": "Drive two hours up to Longji, hike between the villages and stay overnight in a Yao village under the stars."
+            }
+          }
+        ]
+      }
+    ],
+    "transport": {
+      "title": {
+        "zh": "交通指南",
+        "en": "Getting There & Around"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "机场",
+            "en": "Airports"
+          },
+          "detail": {
+            "zh": "两江机场(KWL)距市区约 28 公里，机场大巴约 40 分钟。",
+            "en": "Liangjiang airport (KWL) is 28km from town; the airport bus takes about 40 minutes."
+          }
+        },
+        {
+          "label": {
+            "zh": "高铁",
+            "en": "High-speed rail"
+          },
+          "detail": {
+            "zh": "桂林北/西站可达广州(2.5h)、贵阳；到阳朔建议直接乘大巴。",
+            "en": "Guilin North/West stations link to Guangzhou (2.5h) and Guiyang; for Yangshuo, take the direct bus instead."
+          }
+        },
+        {
+          "label": {
+            "zh": "市内",
+            "en": "In the city"
+          },
+          "detail": {
+            "zh": "市区公交与打车即可；去阳朔乘船最慢但最美，大巴 1.5 小时。",
+            "en": "Buses and taxis cover town; to Yangshuo the boat is slowest but prettiest, the bus takes 1.5h."
+          }
+        }
+      ]
+    },
+    "food": {
+      "title": {
+        "zh": "美食清单",
+        "en": "What to Eat"
+      },
+      "intro": {
+        "zh": "桂林米粉的酸辣与漓江啤酒鱼的鲜嫩，是山水之外的另一重风景。",
+        "en": "Guilin rice noodles and Li River beer fish are the edible scenery — sour, spicy and river-fresh."
+      },
+      "mustTry": [
+        {
+          "name": {
+            "zh": "桂林米粉",
+            "en": "Guilin Rice Noodles"
+          },
+          "why": {
+            "zh": "卤水、酸豆角与脆皮锅烧，本地人一天从一碗粉开始。",
+            "en": "Rice noodles under a spiced brine with pickled beans and crispy pork — the local way to start any day."
+          }
+        },
+        {
+          "name": {
+            "zh": "啤酒鱼",
+            "en": "Beer Fish"
+          },
+          "why": {
+            "zh": "漓江鲜鱼与啤酒番茄同烧，阳朔街头每家店都拿手。",
+            "en": "River fish braised with beer and tomatoes — every Yangshuo street restaurant claims the best."
+          }
+        },
+        {
+          "name": {
+            "zh": "漓江虾",
+            "en": "Li River Shrimp"
+          },
+          "why": {
+            "zh": "小虾配辣椒姜丝清炒，下酒一绝。",
+            "en": "Tiny river shrimp fried with chilli and ginger — perfect with a cold beer."
+          }
+        }
+      ]
+    },
+    "practical": {
+      "title": {
+        "zh": "实用信息",
+        "en": "Good to Know"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "最佳季节",
+            "en": "Best time"
+          },
+          "detail": {
+            "zh": "4–6 月江水丰沛云雾缭绕，9–11 月天晴；夏季多雨。",
+            "en": "April–June brings mist over full rivers, September–November is clear; summers are rainy."
+          }
+        },
+        {
+          "label": {
+            "zh": "票务与船票",
+            "en": "Tickets & cruises"
+          },
+          "detail": {
+            "zh": "漓江游船需提前一天预订；竹筏按段收费，淡季可议价。",
+            "en": "Book Li River cruises a day ahead; bamboo rafts are priced by section and negotiable in low season."
+          }
+        },
+        {
+          "label": {
+            "zh": "支付",
+            "en": "Payments"
+          },
+          "detail": {
+            "zh": "城镇以支付宝/微信为主，龙脊小村备现金更方便。",
+            "en": "Alipay/WeChat Pay in town; carry cash in the Longji villages."
+          }
+        },
+        {
+          "label": {
+            "zh": "网络",
+            "en": "Internet"
+          },
+          "detail": {
+            "zh": "市区与阳朔网络良好，龙脊山区信号弱，提前下载离线地图。",
+            "en": "Good coverage in Guilin and Yangshuo; in the Longji hills signal fades — download offline maps first."
+          }
+        },
+        {
+          "label": {
+            "zh": "过境免签",
+            "en": "Visa-free transit"
+          },
+          "detail": {
+            "zh": "中国 240 小时过境免签覆盖多国旅客，出行前请确认适用条件与联程机票要求。",
+            "en": "China's 240-hour visa-free transit policy covers many nationalities — confirm your eligibility and onward-ticket rules before booking."
+          }
+        }
+      ]
+    }
+  }
+}

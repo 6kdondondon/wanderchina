@@ -1,0 +1,357 @@
+{
+  "id": "dest-008",
+  "slug": "suzhou",
+  "cityName": {
+    "zh": "苏州",
+    "en": "Suzhou"
+  },
+  "coverImage": "https://images.unsplash.com/photo-1689825650048-55d2216868f7?w=2400&q=85&auto=format&fit=crop",
+  "description": {
+    "zh": "园林之城,粉墙黛瓦与小桥流水,评弹声里藏着江南最精致的慢生活。",
+    "en": "The garden city of whitewashed walls and canal bridges, where pingtan ballads carry Jiangnan's most refined pace of life."
+  },
+  "viewCount": 38600,
+  "attractions": [
+    {
+      "id": "suzhou-01",
+      "name": {
+        "zh": "古典园林",
+        "en": "Classical Gardens"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "九座世界遗产园林，拙政园与留园为叠山理水之典范。",
+        "en": "Nine UNESCO-listed gardens — the Humble Administrator's and the Lingering Garden are masterpieces of rock, water and pavilion."
+      },
+      "image": "https://images.unsplash.com/photo-1689825650048-55d2216868f7?w=1600&q=85"
+    },
+    {
+      "id": "suzhou-02",
+      "name": {
+        "zh": "平江路",
+        "en": "Pingjiang Road"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "八百年水巷老街，粉墙黛瓦、石桥与评弹留住老苏州。",
+        "en": "An 800-year-old canal street where whitewashed houses, stone bridges and pingtan ballads keep old Suzhou alive."
+      },
+      "image": "https://images.unsplash.com/photo-1521022741625-63f57c752f95?w=1600&q=85"
+    },
+    {
+      "id": "suzhou-03",
+      "name": {
+        "zh": "虎丘",
+        "en": "Tiger Hill"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "苏东坡称「到苏州不游虎丘乃憾事」，千年云岩寺塔微斜。",
+        "en": "Su Shi's 'must-visit' — the 1,000-year-old leaning Cloud Rock Pagoda and the sword-testing stone."
+      },
+      "image": "https://images.unsplash.com/photo-1750320242026-98b382725f4b?w=1600&q=85"
+    },
+    {
+      "id": "suzhou-04",
+      "name": {
+        "zh": "金鸡湖",
+        "en": "Jinji Lake"
+      },
+      "category": "urban",
+      "description": {
+        "zh": "苏州现代湖滨，环湖步道、摩天轮与璀璨夜景。",
+        "en": "Suzhou's modern waterfront — lakeside promenades, the Suzhou Eye ferris wheel and a shimmering night skyline."
+      },
+      "image": "https://images.unsplash.com/photo-1585625664910-c2dced73d922?w=1600&q=85"
+    },
+    {
+      "id": "suzhou-05",
+      "name": {
+        "zh": "周庄",
+        "en": "Zhouzhuang"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "「东方威尼斯」，双桥、水巷与明清枕水人家。",
+        "en": "The 'Venice of the East' — double bridges, canals and Ming-Qing houses on stilts an hour from downtown Suzhou."
+      },
+      "image": "https://images.unsplash.com/photo-1583599625971-d4b903498fb6?w=1600&q=85"
+    },
+    {
+      "id": "suzhou-06",
+      "name": {
+        "zh": "狮子林",
+        "en": "Lion Grove Garden"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "元代禅宗园林，太湖石假山如迷宫般回环。",
+        "en": "A Yuan-dynasty Chan garden whose taihu-stone rockery loops like a maze."
+      },
+      "image": "https://images.unsplash.com/photo-1754119050531-cad72e8b3a34?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "suzhou-07",
+      "name": {
+        "zh": "山塘街",
+        "en": "Shantang Street"
+      },
+      "category": "culture",
+      "description": {
+        "zh": "白居易开凿的七里长堤，姑苏第一名街。",
+        "en": "The seven-li causeway Bai Juyi built — the first street of Gusu."
+      },
+      "image": "https://images.unsplash.com/photo-1726703276908-31607c1a261d?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "suzhou-08",
+      "name": {
+        "zh": "苏州博物馆",
+        "en": "Suzhou Museum"
+      },
+      "category": "museum",
+      "description": {
+        "zh": "贝聿铭的封山之作，建筑本身即是最值得看的展品。",
+        "en": "I. M. Pei's farewell work — the building itself is the finest exhibit."
+      },
+      "image": "https://images.unsplash.com/photo-1647215502300-029137845811?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "suzhou-09",
+      "name": {
+        "zh": "网师园",
+        "en": "Master of the Nets Garden"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "小园极则，夜游时昆曲评弹古琴次第登场。",
+        "en": "The ultimate small garden, whose night tour stages Kunqu, pingtan and guqin in turn."
+      },
+      "image": "https://images.unsplash.com/photo-1745114392692-ede344e12e34?w=1600&q=80&auto=format&fit=crop"
+    },
+    {
+      "id": "suzhou-10",
+      "name": {
+        "zh": "留园",
+        "en": "Lingering Garden"
+      },
+      "category": "heritage",
+      "description": {
+        "zh": "中国四大名园之一，冠云峰与百米长廊闻名。",
+        "en": "One of China's four great gardens, famed for the Cloud-Capped Peak and its long corridor."
+      },
+      "image": "https://images.unsplash.com/photo-1689825680689-91ead06a16ca?w=1600&q=80&auto=format&fit=crop"
+    }
+  ],
+  "guide": {
+    "itinerary": [
+      {
+        "durationDays": 1,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "园林与水巷",
+              "en": "Gardens and Canals"
+            },
+            "highlights": [
+              "Classical Gardens",
+              "Pingjiang Road"
+            ],
+            "note": {
+              "zh": "上午拙政园看叠山理水，下午平江路乘手摇船听评弹。",
+              "en": "Morning at the Humble Administrator's Garden, afternoon drifting Pingjiang Road's canal with pingtan ballads aboard."
+            }
+          }
+        ]
+      },
+      {
+        "durationDays": 3,
+        "days": [
+          {
+            "day": 1,
+            "title": {
+              "zh": "园林与平江",
+              "en": "Gardens and Pingjiang"
+            },
+            "highlights": [
+              "Classical Gardens",
+              "Pingjiang Road"
+            ],
+            "note": {
+              "zh": "上午拙政园，傍晚平江路石桥边听评弹，吃一碗苏式汤面。",
+              "en": "The Humble Administrator's Garden by morning; by dusk, pingtan at a Pingjiang bridge and a bowl of suzhou noodles."
+            }
+          },
+          {
+            "day": 2,
+            "title": {
+              "zh": "虎丘与新城",
+              "en": "Tiger Hill and the New Town"
+            },
+            "highlights": [
+              "Tiger Hill",
+              "Jinji Lake"
+            ],
+            "note": {
+              "zh": "上午虎丘登云岩寺塔，下午金鸡湖滨看摩天轮与湖畔天际线。",
+              "en": "Climb Tiger Hill's leaning pagoda in the morning, then take in the lakeside skyline and ferris wheel at Jinji Lake."
+            }
+          },
+          {
+            "day": 3,
+            "title": {
+              "zh": "周庄水乡",
+              "en": "Zhouzhuang Water Town"
+            },
+            "highlights": [
+              "Zhouzhuang"
+            ],
+            "note": {
+              "zh": "乘旅游专线车 1 小时到周庄，摇橹船穿双桥，吃万三蹄。",
+              "en": "A one-hour ride to Zhouzhuang; punt under the double bridges and finish with the town's famous braised pork knuckle."
+            }
+          }
+        ]
+      }
+    ],
+    "transport": {
+      "title": {
+        "zh": "交通指南",
+        "en": "Getting There & Around"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "机场",
+            "en": "Airports"
+          },
+          "detail": {
+            "zh": "苏州无机场，虹桥/SHA落地后高铁 25 分钟即达；浦东机场大巴约 2 小时。",
+            "en": "Suzhou has no airport — from Hongqiao it's a 25-minute train ride; buses from Pudong take about 2 hours."
+          }
+        },
+        {
+          "label": {
+            "zh": "高铁",
+            "en": "High-speed rail"
+          },
+          "detail": {
+            "zh": "苏州站/北站到上海 25 分钟、杭州 1 小时；古镇建议乘旅游专线车。",
+            "en": "Suzhou station links to Shanghai (25min) and Hangzhou (1h); use the tourist buses for the water towns."
+          }
+        },
+        {
+          "label": {
+            "zh": "市内",
+            "en": "In the city"
+          },
+          "detail": {
+            "zh": "老城巷弄适合步行与骑行；地铁 1/4 号线串联园林与金鸡湖。",
+            "en": "The old lanes are made for walking and cycling; metro lines 1 and 4 link the gardens with Jinji Lake."
+          }
+        }
+      ]
+    },
+    "food": {
+      "title": {
+        "zh": "美食清单",
+        "en": "What to Eat"
+      },
+      "intro": {
+        "zh": "苏帮菜甜淡精致——响油鳝糊的镬气与三虾面的时令鲜，都藏着江南的讲究。",
+        "en": "Suzhou cuisine is sweet and precise — sizzling eel in hot oil, seasonal 'three-shrimp' noodles — Jiangnan refinement on a plate."
+      },
+      "mustTry": [
+        {
+          "name": {
+            "zh": "苏式汤面",
+            "en": "Suzhou Noodles"
+          },
+          "why": {
+            "zh": "细面配红汤或白汤，浇头几十种任选，枫镇大面是夏日至味。",
+            "en": "Fine noodles in red or white broth with dozens of toppings — try the fermented-grain 'Fengzhen' bowl in summer."
+          }
+        },
+        {
+          "name": {
+            "zh": "响油鳝糊",
+            "en": "Sizzling Eel"
+          },
+          "why": {
+            "zh": "鳝丝现炒上桌浇热油，噼啪作响蒜香四溢。",
+            "en": "Stir-fried eel strips under hot oil poured at the table — it sizzles, crackles and smells of garlic."
+          }
+        },
+        {
+          "name": {
+            "zh": "万三蹄",
+            "en": "Wansan Pork Knuckle"
+          },
+          "why": {
+            "zh": "周庄名菜，冰糖焖至酥烂脱骨，肥而不腻。",
+            "en": "Zhouzhuang's signature — pork knuckle braised in rock sugar until it falls off the bone."
+          }
+        }
+      ]
+    },
+    "practical": {
+      "title": {
+        "zh": "实用信息",
+        "en": "Good to Know"
+      },
+      "items": [
+        {
+          "label": {
+            "zh": "最佳季节",
+            "en": "Best time"
+          },
+          "detail": {
+            "zh": "3–5 月园林花开、9–11 月桂香满城；梅雨季（6–7 月）多雨。",
+            "en": "March–May for gardens in bloom, September–November for osmanthus; the plum-rain season (June–July) is wet."
+          }
+        },
+        {
+          "label": {
+            "zh": "门票预约",
+            "en": "Entry & tickets"
+          },
+          "detail": {
+            "zh": "拙政园、留园需在线预约分时入园；平江路免费，摇橹船码头现场购票。",
+            "en": "Book timed entry online for the Humble Administrator's and Lingering gardens; Pingjiang Road is free, punts are walk-up."
+          }
+        },
+        {
+          "label": {
+            "zh": "支付",
+            "en": "Payments"
+          },
+          "detail": {
+            "zh": "支付宝/微信全城通用，古镇小铺也扫码。",
+            "en": "Alipay/WeChat Pay throughout, even at water-town stalls."
+          }
+        },
+        {
+          "label": {
+            "zh": "网络",
+            "en": "Internet"
+          },
+          "detail": {
+            "zh": "市区与古镇信号稳定；漫游或机场 SIM 均可。",
+            "en": "Solid coverage in town and the water towns; roaming or an airport SIM both work."
+          }
+        },
+        {
+          "label": {
+            "zh": "过境免签",
+            "en": "Visa-free transit"
+          },
+          "detail": {
+            "zh": "中国 240 小时过境免签覆盖多国旅客，出行前请确认适用条件与联程机票要求。",
+            "en": "China's 240-hour visa-free transit policy covers many nationalities — confirm your eligibility and onward-ticket rules before booking."
+          }
+        }
+      ]
+    }
+  }
+}

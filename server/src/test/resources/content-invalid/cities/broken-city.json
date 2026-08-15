@@ -1,0 +1,33 @@
+{
+  "id": "dest-099",
+  "slug": "broken-city",
+  "cityName": { "zh": "损坏城", "en": "Broken City" },
+  "coverImage": "https://images.unsplash.com/photo-9?w=2400&q=85",
+  "description": {
+    "zh": "用于校验失败的夹具。",
+    "en": "A fixture city that fails validation."
+  },
+  "viewCount": 1,
+  "attractions": [
+    {
+      "id": "broken-01",
+      "name": { "zh": "景点一", "en": "Sight One" },
+      "category": "landmark",
+      "description": {
+        "zh": "描述一。",
+        "en": "Description one."
+      },
+      "image": "https://images.unsplash.com/photo-10?w=1600&q=85"
+    },
+    {
+      "id": "broken-02",
+      "name": { "zh": "景点二", "en": "Sight Two" },
+      "category": "landmark",
+      "description": {
+        "zh": "描述二。",
+        "en": "Description two."
+      },
+      "image": "https://images.unsplash.com/photo-11?w=1600&q=85"
+    }
+  ]
+}
