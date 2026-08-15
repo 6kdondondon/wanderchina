@@ -62,3 +62,4 @@
 - ✅ Session:httpOnly + sameSite=strict + 30 分钟超时;`SESSION_COOKIE_SECURE=true`(生产 HTTPS 注入)
 - ✅ 上传:图片 Magic Bytes 校验(PNG/JPEG/WebP),伪造文件头拒绝落盘
 - ✅ CI:push/PR 自动跑后端 verify(行覆盖 ≥80%)+ 前端测试/阈值/构建
+1

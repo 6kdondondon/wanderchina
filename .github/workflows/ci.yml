@@ -2,7 +2,8 @@ name: CI
 
 on:
   push:
-    branches: [main]
+    # 同时监听 master 与 main(仓库默认分支为 master)
+    branches: [master, main]
   pull_request:
 
 jobs:

@@ -46,11 +46,13 @@ my-first-project/
 ## 工程运行（WanderChina 城市旅游站）
 
 - **前端 `web/`**（Next.js 16 App Router + Tailwind CSS）：
-  `cd web && npm install && npm run dev` → http://localhost:3000（dev 经 rewrites 代理 `/api/*` 至本地后端）
+  先 `cd web`，再 `npm install`，然后 `npm run dev` → http://localhost:3000（dev 经 rewrites 代理 `/api/*` 至本地后端）
 - **后端 `server/`**（Spring Boot 4.1 + Java 21，纯 REST，需 JDK 21 与 Maven 3.9+）：
-  `cd server && mvn spring-boot:run` → http://localhost:8080
+  先 `cd server`，再 `mvn spring-boot:run` → http://localhost:8080
 - **测试**：前端 `cd web && npm test`（Vitest）；后端 `cd server && mvn test`（JUnit 5 + MockMvc）
 - **联调**：先启动后端，再启动前端；内容为 8 城双语 JSON（`server/src/main/resources/content/cities/`），启动时 fail-fast 校验
+
+> 注：Windows PowerShell 5.1 不支持 `&&`，请用分号 `;` 分隔或逐行执行（如 `cd web; npm install; npm run dev`）。
 
 ## OpenSpec CLI（已集成）
 
